@@ -1,0 +1,1201 @@
+Place,Type,Rating,Reviews,EntryFee,Season,Month,Visitors,Distance_From_Taj_km,CrowdLevel,Temperature,Humidity,Weekend,Holiday,Budget_Category,Hotel_Price_INR,Nearby_Places,Hotel_Budget_Label
+Jama Masjid,Wildlife,4.66,212892,1500,Winter,11,8265,8.6,Low,11.9,43,0,1,High,2640.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Itmad-ud-Daulah,Garden,4.72,257709,50,Monsoon,8,7311,49.6,Low,29.8,77,1,0,Low,600.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Sadar Bazaar,Heritage,4.38,154503,300,Winter,1,4747,19.0,Low,24.6,66,1,0,Medium,1440.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Sadar Bazaar,Museum,4.45,278538,600,Summer,4,5890,34.3,Low,24.4,37,1,0,Medium,960.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Sadar Bazaar,Market,4.22,73148,50,Winter,2,57387,22.6,High,13.9,27,0,0,Low,1050.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Anguri Bagh,Heritage,4.0,286601,1100,Summer,4,13653,11.2,Low,28.2,82,1,1,High,1650.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Sadar Bazaar,Garden,4.78,16534,1100,Monsoon,10,27851,3.2,Medium,20.4,72,1,1,High,2730.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Chini Ka Rauza,Wildlife,4.4,241584,600,Winter,12,53214,9.1,High,10.5,28,1,0,Medium,3070.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Luxury
+Sadar Bazaar,Museum,4.02,169231,100,Winter,11,14666,4.6,Low,21.5,60,1,0,Low,1080.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Chini Ka Rauza,Wildlife,3.9,82373,600,Winter,2,32818,30.0,Medium,18.8,54,0,0,Medium,1480.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Museum,4.64,103806,1500,Monsoon,3,47453,25.2,High,26.7,34,1,1,High,2410.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Sadar Bazaar,Entertainment,3.83,253550,0,Monsoon,3,43523,28.6,High,32.3,42,0,0,Low,740.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mariam's Tomb,Religious,4.84,48585,50,Summer,4,44557,32.0,High,37.9,47,1,1,Low,1270.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Market,4.16,80766,300,Winter,11,23976,16.6,Medium,13.5,46,1,0,Medium,1560.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Entertainment,4.14,26959,100,Monsoon,9,31320,24.8,Medium,32.2,63,1,0,Low,560.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Kalakriti Cultural Show,Market,4.57,44353,300,Monsoon,8,19675,13.3,Medium,25.9,75,0,0,Medium,1050.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Mahal,Garden,4.25,274536,0,Winter,2,48717,8.1,High,25.7,51,1,1,Low,1660.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Jama Masjid,Wildlife,4.64,292486,1100,Monsoon,7,4327,24.0,Low,41.5,30,0,1,High,1420.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Mahal,Heritage,4.36,56663,600,Winter,12,28370,30.0,Medium,31.7,38,1,0,Medium,1750.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Mariam's Tomb,Religious,4.51,219835,0,Summer,4,21360,20.5,Medium,26.6,20,0,1,Low,680.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Chini Ka Rauza,Heritage,4.82,90981,50,Winter,2,32306,12.2,Medium,15.6,79,0,1,Low,1380.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Taj Mahal,Market,4.41,296999,100,Winter,12,9158,17.6,Low,21.2,67,1,0,Low,730.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Market,4.78,148946,0,Monsoon,8,34711,39.5,Medium,31.4,44,0,1,Low,640.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Anguri Bagh,Garden,4.56,117296,300,Winter,2,26736,1.9,Medium,25.8,67,1,1,Medium,2790.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Ram Bagh,Museum,4.52,261687,300,Monsoon,3,43914,19.0,High,18.5,49,1,1,Medium,1590.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Taj Museum,Religious,4.8,297890,50,Summer,6,50404,25.6,High,28.5,83,0,0,Low,980.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Sadar Bazaar,Entertainment,4.43,110983,0,Monsoon,3,58491,47.1,High,40.5,25,0,1,Low,750.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Chini Ka Rauza,Entertainment,4.16,136373,600,Monsoon,8,51758,48.2,High,37.3,82,0,0,Medium,1180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Jama Masjid,Heritage,3.99,170656,50,Monsoon,3,57006,42.4,High,39.8,65,1,1,Low,880.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Mariam's Tomb,Market,3.95,87074,50,Monsoon,7,36177,16.8,Medium,37.2,28,0,1,Low,490.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Entertainment,4.69,240362,50,Monsoon,10,31592,31.0,Medium,12.6,26,0,1,Low,690.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Museum,Wildlife,3.88,242549,1100,Winter,1,27547,44.4,Medium,10.9,85,1,0,High,2440.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Mariam's Tomb,Market,4.31,185798,1100,Monsoon,3,52300,42.1,High,37.5,68,1,1,High,2270.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Akbar's Tomb,Museum,4.39,118632,600,Summer,6,56843,11.6,High,29.9,87,1,0,Medium,2120.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Mehtab Bagh,Market,4.5,78523,600,Monsoon,3,39233,26.3,Medium,20.3,36,1,0,Medium,1280.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Wildlife,3.89,37217,600,Monsoon,10,7949,42.0,Low,32.3,20,1,1,Medium,870.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Mahal,Museum,4.06,10237,0,Winter,2,47543,46.8,High,30.4,80,0,1,Low,1170.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Entertainment,4.6,221139,50,Summer,6,3679,8.8,Low,13.8,48,1,1,Low,660.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Itmad-ud-Daulah,Museum,4.14,83781,300,Winter,1,31124,24.2,Medium,13.1,67,0,0,Medium,1560.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Mehtab Bagh,Heritage,4.24,28049,1100,Summer,5,34580,44.4,Medium,18.3,29,1,0,High,1970.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Heritage,4.52,32663,1500,Monsoon,8,32977,2.3,Medium,28.7,43,1,1,High,2640.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Fatehpur Sikri,Wildlife,4.3,256492,300,Winter,1,42770,41.2,High,30.8,62,1,0,Medium,2290.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Taj Museum,Wildlife,3.84,105386,1500,Winter,2,29472,33.1,Medium,22.3,53,0,0,High,2000.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Jama Masjid,Wildlife,4.57,162164,100,Monsoon,10,2412,2.9,Low,23.4,55,1,0,Low,810.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Chini Ka Rauza,Religious,4.6,22955,50,Winter,1,7104,39.0,Low,20.9,81,1,0,Low,790.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Sadar Bazaar,Heritage,4.63,117856,100,Monsoon,7,23352,19.5,Medium,27.1,32,0,0,Low,630.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Wildlife,4.85,205968,1500,Winter,12,19101,34.2,Medium,25.4,35,0,0,High,2780.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Fatehpur Sikri,Wildlife,4.41,242027,600,Monsoon,9,3167,39.7,Low,12.9,61,1,0,Medium,830.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Museum,4.29,43102,600,Monsoon,10,39098,35.6,Medium,41.0,28,1,1,Medium,1190.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Heritage,3.89,182804,50,Summer,6,29569,44.7,Medium,14.7,48,0,1,Low,560.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Entertainment,4.77,173152,600,Winter,1,27731,18.2,Medium,32.7,38,0,1,Medium,2140.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Akbar's Tomb,Museum,4.07,229786,1500,Winter,11,17485,25.1,Medium,10.4,77,1,1,High,3380.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Ram Bagh,Entertainment,4.62,44298,600,Monsoon,9,16683,48.1,Medium,22.0,44,1,0,Medium,1300.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Entertainment,4.68,134695,600,Summer,6,36620,16.8,Medium,11.4,55,0,0,Medium,1270.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Heritage,3.98,57528,1100,Winter,2,54638,49.8,High,32.3,22,1,0,High,3720.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Chini Ka Rauza,Religious,4.85,16023,1100,Winter,12,25959,31.4,Medium,18.9,55,1,1,High,4190.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Luxury
+Wildlife SOS,Wildlife,4.09,132016,300,Winter,2,22159,23.2,Medium,11.0,52,0,1,Medium,1410.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Museum,Wildlife,4.7,61178,600,Monsoon,3,52990,46.0,High,12.6,49,1,0,Medium,1380.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Museum,Entertainment,4.25,66813,0,Monsoon,7,36961,49.4,Medium,14.8,45,0,0,Low,480.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Akbar's Tomb,Religious,4.43,156456,50,Winter,11,12344,21.3,Low,18.7,74,1,1,Low,850.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Entertainment,4.9,55612,1500,Summer,5,25524,36.6,Medium,34.2,36,0,1,High,2150.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Chini Ka Rauza,Market,4.85,26949,0,Winter,1,39744,38.1,Medium,11.5,58,1,1,Low,1220.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Agra Fort,Market,4.71,168121,300,Summer,6,44944,28.0,High,28.0,76,0,1,Medium,1790.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Mariam's Tomb,Museum,4.63,86317,300,Monsoon,7,41649,18.2,High,28.9,49,0,0,Medium,1250.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Museum,4.18,255875,1100,Winter,2,6854,26.7,Low,32.3,48,1,1,High,2250.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Ram Bagh,Heritage,4.65,130911,600,Monsoon,10,29169,31.4,Medium,21.1,62,1,0,Medium,1170.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Museum,4.31,216791,1500,Monsoon,9,8090,7.8,Low,30.5,23,1,0,High,1440.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Fatehpur Sikri,Religious,4.53,33732,50,Winter,11,13314,3.0,Low,15.4,61,0,1,Low,1230.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Itmad-ud-Daulah,Market,4.39,152979,50,Winter,1,29693,18.8,Medium,26.1,64,0,0,Low,820.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Wildlife SOS,Heritage,4.56,264127,1100,Monsoon,9,47162,46.1,High,12.0,45,1,0,High,2880.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Ram Bagh,Heritage,4.0,116317,1100,Monsoon,3,30699,19.1,Medium,24.8,45,1,0,High,1830.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Ram Bagh,Religious,4.56,43638,300,Monsoon,7,42940,43.5,High,21.3,34,1,0,Medium,1340.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Jama Masjid,Entertainment,3.82,252736,0,Winter,12,31926,5.4,Medium,27.1,44,0,0,Low,820.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Mehtab Bagh,Heritage,4.19,87152,600,Summer,4,28734,29.6,Medium,33.6,27,1,0,Medium,1280.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.11,199053,300,Monsoon,10,56553,30.8,High,17.8,78,0,1,Medium,1350.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Itmad-ud-Daulah,Heritage,3.81,121421,1100,Winter,1,7622,24.9,Low,37.2,81,1,1,High,2340.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Mariam's Tomb,Museum,3.89,236966,600,Monsoon,9,12787,49.9,Low,38.7,23,0,1,Medium,750.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Akbar's Tomb,Heritage,4.6,265669,0,Monsoon,8,55441,28.3,High,28.3,70,0,1,Low,750.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Market,4.16,96922,300,Monsoon,10,51376,37.1,High,27.0,20,1,1,Medium,1420.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Akbar's Tomb,Entertainment,4.83,52362,0,Winter,11,47745,23.3,High,27.6,29,1,1,Low,1510.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Taj Museum,Garden,4.08,113872,0,Summer,4,53976,30.2,High,25.1,54,1,0,Low,980.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Entertainment,4.86,132309,600,Winter,12,10567,49.6,Low,16.6,54,0,1,Medium,1480.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Wildlife,4.71,63596,1100,Monsoon,8,32523,9.0,Medium,15.3,24,0,0,High,1940.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Anguri Bagh,Garden,4.15,219057,0,Summer,4,45303,23.1,High,32.8,51,0,0,Low,680.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Akbar's Tomb,Heritage,4.28,155168,0,Monsoon,7,36016,20.2,Medium,27.0,72,1,1,Low,660.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Museum,4.27,228810,1500,Monsoon,3,19586,17.4,Medium,14.5,34,0,0,High,1490.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Mahal,Wildlife,4.43,56356,1100,Monsoon,7,34184,16.3,Medium,18.0,74,0,1,High,1920.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Market,4.64,248322,50,Winter,2,45872,6.0,High,27.2,66,1,0,Low,1820.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Ram Bagh,Wildlife,4.35,287247,600,Monsoon,8,16382,21.0,Medium,34.7,46,0,0,Medium,1050.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Wildlife,4.59,135330,600,Summer,4,7779,9.9,Low,39.1,57,1,1,Medium,1230.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Jama Masjid,Museum,4.84,138515,50,Monsoon,10,12380,7.8,Low,13.2,79,0,1,Low,540.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Sadar Bazaar,Wildlife,4.67,5126,50,Summer,4,29632,29.2,Medium,29.4,70,0,1,Low,790.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Heritage,4.8,39560,1100,Summer,6,24116,49.3,Medium,36.8,73,0,0,High,2130.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Taj Mahal,Museum,4.37,147766,0,Summer,6,11524,17.4,Low,35.7,45,0,0,Low,490.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Wildlife,4.75,144649,1500,Monsoon,9,10666,37.1,Low,24.5,62,0,1,High,1560.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Kalakriti Cultural Show,Religious,3.99,287100,0,Summer,6,57472,39.2,High,18.9,45,1,1,Low,950.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Itmad-ud-Daulah,Heritage,4.87,24816,0,Monsoon,7,39011,21.3,Medium,12.7,80,1,0,Low,730.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Jama Masjid,Heritage,4.27,98501,1100,Monsoon,7,29952,2.8,Medium,25.1,59,0,1,High,2390.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Mahal,Market,4.3,142717,300,Monsoon,3,40000,20.6,Medium,27.9,82,1,0,Medium,920.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Ram Bagh,Entertainment,4.84,83623,50,Monsoon,7,36249,45.0,Medium,26.9,74,1,1,Low,700.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Agra Fort,Museum,3.83,212606,100,Monsoon,8,49063,10.6,High,26.2,73,0,0,Low,650.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Itmad-ud-Daulah,Religious,4.52,106358,50,Monsoon,3,9970,12.9,Low,33.1,65,0,1,Low,590.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mehtab Bagh,Wildlife,3.96,91925,1500,Summer,5,2822,44.9,Low,10.4,26,0,0,High,1160.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Religious,4.44,167491,50,Monsoon,3,10705,45.6,Low,30.0,30,1,0,Low,500.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Religious,3.84,19596,600,Monsoon,7,15221,38.9,Medium,21.6,72,1,0,Medium,1070.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mehtab Bagh,Garden,4.66,261713,1100,Summer,6,21063,49.3,Medium,25.1,33,0,1,High,1950.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Agra Fort,Entertainment,4.08,153757,100,Monsoon,9,53693,49.2,High,26.8,56,0,1,Low,740.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Entertainment,4.43,36653,50,Monsoon,10,41952,20.9,High,25.9,46,0,0,Low,810.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Akbar's Tomb,Religious,4.08,182900,0,Monsoon,8,49924,9.6,High,39.3,45,0,1,Low,820.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Garden,3.98,197192,100,Winter,2,23172,30.6,Medium,17.9,40,0,1,Low,820.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Kalakriti Cultural Show,Wildlife,4.59,233071,100,Winter,1,52485,24.3,High,31.2,41,0,1,Low,1320.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Mahal,Garden,4.39,119130,100,Summer,4,33987,3.5,Medium,25.9,45,1,0,Low,930.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Heritage,4.6,39008,600,Monsoon,8,11130,30.3,Low,24.7,54,0,1,Medium,930.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Wildlife,4.86,25581,50,Winter,12,25051,18.7,Medium,12.9,68,0,0,Low,1140.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Wildlife SOS,Heritage,4.37,156563,1100,Monsoon,7,46623,43.8,High,33.4,40,0,0,High,2180.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Itmad-ud-Daulah,Market,4.88,191833,0,Summer,6,56539,11.8,High,41.6,45,0,1,Low,1330.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Wildlife SOS,Museum,4.0,286685,50,Winter,1,18774,2.7,Medium,32.3,28,0,1,Low,1450.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Garden,4.84,292654,100,Winter,11,39265,26.6,Medium,30.6,33,0,1,Low,1030.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Wildlife,4.33,139055,50,Winter,12,22662,20.8,Medium,28.3,23,0,1,Low,1140.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Entertainment,4.37,259444,50,Winter,2,11323,12.4,Low,10.8,61,1,1,Low,1060.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Kalakriti Cultural Show,Museum,4.83,44974,1100,Winter,2,18371,3.6,Medium,12.8,81,0,1,High,4970.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Chini Ka Rauza,Wildlife,4.65,186144,1500,Monsoon,9,5430,26.6,Low,33.4,68,0,0,High,1440.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Anguri Bagh,Market,4.13,193847,0,Winter,2,26557,3.2,Medium,13.5,87,1,0,Low,1360.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Wildlife SOS,Entertainment,3.9,136878,1500,Summer,5,42970,45.3,High,41.7,71,1,0,High,2120.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Ram Bagh,Wildlife,4.47,66665,0,Summer,6,53417,2.8,High,40.6,25,0,0,Low,1100.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Museum,4.77,81898,300,Monsoon,7,20297,26.7,Medium,18.3,54,1,1,Medium,1280.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Heritage,4.79,12906,1100,Monsoon,8,56028,12.0,High,27.2,87,1,0,High,3400.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Luxury
+Agra Fort,Religious,4.23,48642,300,Monsoon,9,34284,44.5,Medium,40.6,61,0,0,Medium,1020.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Ram Bagh,Heritage,4.61,86121,300,Summer,5,35742,1.2,Medium,32.3,67,1,1,Medium,1700.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Akbar's Tomb,Entertainment,3.92,91988,0,Winter,12,40001,25.3,High,25.4,77,0,1,Low,1200.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Garden,4.42,264820,0,Monsoon,8,22695,40.1,Medium,31.1,78,0,1,Low,620.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Chini Ka Rauza,Entertainment,4.06,162364,50,Winter,11,22670,35.3,Medium,16.1,24,0,0,Low,800.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Wildlife SOS,Heritage,4.77,83249,50,Monsoon,3,4719,17.4,Low,33.8,50,1,1,Low,520.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Market,3.81,223335,600,Winter,12,11882,49.1,Low,30.2,79,1,1,Medium,1230.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Taj Museum,Religious,4.11,34257,0,Summer,6,44207,42.2,High,22.5,56,0,1,Low,970.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mehtab Bagh,Wildlife,3.87,263778,0,Summer,4,16859,4.3,Medium,28.6,84,1,1,Low,950.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Ram Bagh,Religious,4.76,120374,600,Winter,2,23195,37.7,Medium,14.2,26,0,0,Medium,1710.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Taj Mahal,Market,4.08,232286,50,Monsoon,3,13745,14.4,Low,41.9,32,0,0,Low,500.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Museum,4.04,289186,100,Winter,11,54048,48.2,High,11.0,40,0,1,Low,1190.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Itmad-ud-Daulah,Religious,4.24,199488,600,Summer,4,7626,21.1,Low,38.6,34,1,0,Medium,1010.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Fatehpur Sikri,Heritage,4.59,31385,1500,Monsoon,9,25019,24.2,Medium,41.0,65,0,0,High,1930.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Taj Museum,Entertainment,4.65,248373,50,Monsoon,8,32707,1.9,Medium,35.5,63,0,1,Low,870.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Sadar Bazaar,Garden,4.0,267670,0,Monsoon,3,49837,6.7,High,14.0,28,1,1,Low,1010.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Chini Ka Rauza,Wildlife,4.44,236809,100,Summer,6,31759,23.3,Medium,10.4,37,1,1,Low,770.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Agra Fort,Market,4.12,157876,0,Summer,6,53195,39.2,High,11.3,70,1,0,Low,840.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Taj Mahal,Wildlife,4.43,250198,1100,Monsoon,9,31781,11.3,Medium,21.1,59,1,1,High,2090.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Sadar Bazaar,Heritage,4.39,181076,1100,Winter,2,25116,4.9,Medium,22.7,85,1,0,High,4470.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Luxury
+Wildlife SOS,Market,4.68,201713,1500,Monsoon,10,27003,6.1,Medium,30.4,86,0,1,High,2230.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Chini Ka Rauza,Market,3.86,162087,0,Monsoon,9,27291,43.7,Medium,32.9,81,1,1,Low,550.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mariam's Tomb,Religious,4.53,103511,300,Monsoon,7,13653,41.0,Low,24.5,22,0,0,Medium,690.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Sadar Bazaar,Garden,4.6,77715,1500,Winter,11,46555,8.8,High,37.9,38,0,1,High,5270.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Luxury
+Mehtab Bagh,Entertainment,4.76,269500,1500,Monsoon,8,28911,25.4,Medium,27.8,37,0,1,High,1780.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Itmad-ud-Daulah,Heritage,4.52,276090,100,Winter,11,47500,4.5,High,11.0,26,1,0,Low,1830.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Anguri Bagh,Entertainment,4.62,293107,1100,Monsoon,10,41443,25.7,High,27.4,70,1,0,High,2540.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Mehtab Bagh,Garden,4.24,48585,1500,Summer,5,28017,39.9,Medium,31.0,77,1,0,High,2300.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Sadar Bazaar,Religious,4.49,24975,300,Winter,2,25279,30.5,Medium,30.2,33,1,1,Medium,1870.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Jama Masjid,Entertainment,3.88,140720,1100,Summer,5,52677,43.7,High,24.2,21,0,1,High,2400.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Mahal,Religious,4.87,149832,300,Monsoon,9,34419,48.5,Medium,24.5,30,1,0,Medium,1310.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Market,4.29,116453,0,Monsoon,10,44240,23.0,High,28.8,20,0,1,Low,740.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Akbar's Tomb,Wildlife,3.84,187958,600,Winter,12,17563,24.3,Medium,37.0,63,1,1,Medium,1850.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Mariam's Tomb,Museum,4.03,39707,50,Summer,6,18001,7.0,Medium,17.4,45,0,0,Low,660.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Religious,4.0,239554,600,Summer,6,31856,25.9,Medium,11.3,39,0,1,Medium,1110.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Ram Bagh,Religious,3.82,50272,50,Winter,11,17398,23.3,Medium,26.5,69,0,1,Low,940.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Wildlife,3.83,299700,300,Monsoon,7,3969,10.9,Low,31.5,20,0,1,Medium,810.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Museum,Market,4.86,251958,50,Summer,5,50320,42.1,High,40.2,49,1,1,Low,1020.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Garden,4.75,178895,0,Monsoon,8,56061,46.0,High,29.2,50,1,1,Low,1120.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Entertainment,3.92,41059,50,Monsoon,9,39873,30.6,Medium,20.2,52,0,0,Low,480.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Heritage,4.42,202096,100,Summer,5,27923,32.9,Medium,34.5,23,1,0,Low,670.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Akbar's Tomb,Garden,4.77,250014,100,Winter,2,19772,41.1,Medium,13.8,73,0,0,Low,880.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Museum,4.2,239182,1500,Winter,1,11108,19.6,Low,27.6,52,0,1,High,2160.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Taj Mahal,Religious,3.82,114834,100,Winter,12,13207,33.7,Low,29.8,65,0,0,Low,650.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Garden,4.37,245069,300,Monsoon,8,33348,40.9,Medium,13.5,24,1,1,Medium,1020.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Itmad-ud-Daulah,Museum,4.32,217781,50,Winter,12,28987,47.8,Medium,10.6,42,0,0,Low,930.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mariam's Tomb,Entertainment,4.85,133803,100,Winter,12,38914,4.0,Medium,39.9,38,1,1,Low,1700.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Museum,Wildlife,4.11,172450,600,Summer,5,8894,27.1,Low,28.6,55,1,1,Medium,990.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Agra Fort,Heritage,4.71,91365,100,Summer,4,36054,34.4,Medium,15.8,32,0,0,Low,620.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mariam's Tomb,Heritage,4.0,124735,300,Monsoon,10,56355,24.7,High,35.8,20,1,1,Medium,1510.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Museum,Garden,3.8,201501,1100,Winter,11,36068,44.3,Medium,17.3,28,0,1,High,2450.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Ram Bagh,Garden,4.72,207903,0,Monsoon,9,37993,13.5,Medium,19.7,43,0,1,Low,900.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Sadar Bazaar,Museum,4.69,239386,300,Monsoon,10,5040,21.8,Low,14.9,68,0,1,Medium,750.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Agra Fort,Heritage,4.39,73388,1500,Monsoon,7,29042,30.7,Medium,27.5,29,0,1,High,1690.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Taj Museum,Entertainment,4.35,22727,100,Monsoon,9,6358,35.1,Low,22.9,58,0,0,Low,380.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Kalakriti Cultural Show,Museum,3.94,81329,1500,Monsoon,8,41532,4.9,High,12.7,55,0,0,High,3000.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Ram Bagh,Heritage,4.18,121492,0,Winter,11,5713,33.8,Low,12.2,51,0,1,Low,820.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Garden,4.39,79069,1100,Monsoon,3,7249,49.7,Low,31.2,54,1,0,High,1290.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Wildlife,4.44,100673,300,Monsoon,8,49556,9.6,High,32.1,74,1,1,Medium,1950.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Anguri Bagh,Market,4.7,73619,0,Monsoon,9,48479,33.6,High,35.5,35,1,0,Low,1000.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Jama Masjid,Wildlife,3.97,227724,300,Monsoon,3,43323,12.9,High,31.5,89,1,1,Medium,1690.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Ram Bagh,Museum,4.47,15699,1100,Winter,1,11715,35.7,Low,11.2,42,1,0,High,2360.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Agra Fort,Heritage,4.18,183936,0,Summer,5,20880,16.0,Medium,22.7,42,1,1,Low,710.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Museum,4.81,70450,1500,Summer,6,6437,28.8,Low,22.5,31,0,0,High,1300.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Wildlife SOS,Market,4.49,196703,50,Winter,2,9629,40.5,Low,35.3,71,1,0,Low,930.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Entertainment,3.99,25609,100,Monsoon,3,9373,48.8,Low,30.5,44,1,0,Low,500.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Taj Museum,Market,4.82,10901,0,Winter,1,27709,45.0,Medium,36.5,71,0,0,Low,1070.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Chini Ka Rauza,Market,4.53,253289,600,Monsoon,9,41905,25.8,High,17.4,64,1,1,Medium,1540.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Sadar Bazaar,Entertainment,4.28,40262,1100,Summer,4,53871,11.6,High,29.8,79,0,0,High,2570.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Mariam's Tomb,Religious,4.66,255497,1100,Summer,5,38618,38.0,Medium,29.8,28,0,0,High,2050.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Chini Ka Rauza,Wildlife,4.0,159363,0,Monsoon,3,34003,32.0,Medium,17.3,71,0,1,Low,640.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mehtab Bagh,Wildlife,4.27,37371,1500,Summer,6,7693,33.0,Low,21.3,46,1,1,High,1860.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Anguri Bagh,Museum,4.23,198021,1500,Summer,5,6481,7.6,Low,23.4,40,1,0,High,1920.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Wildlife SOS,Museum,4.04,158812,50,Summer,5,26817,31.8,Medium,16.4,64,1,1,Low,770.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Religious,4.4,140870,600,Winter,1,53507,14.0,High,14.8,87,1,1,Medium,2660.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Sadar Bazaar,Garden,4.69,295524,300,Monsoon,8,32620,23.5,Medium,35.1,32,0,0,Medium,910.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Heritage,4.56,8631,600,Monsoon,9,44080,42.2,High,11.2,79,1,0,Medium,1650.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Sadar Bazaar,Religious,4.53,224861,0,Monsoon,7,51230,44.6,High,24.4,64,0,0,Low,790.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Sadar Bazaar,Heritage,4.55,206548,0,Monsoon,7,30758,36.1,Medium,12.3,43,0,1,Low,560.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Entertainment,4.61,146214,1100,Summer,4,50355,18.1,High,34.8,26,0,1,High,2390.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Fatehpur Sikri,Religious,3.91,109797,1100,Monsoon,10,12759,14.0,Low,10.7,27,1,1,High,1690.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Chini Ka Rauza,Heritage,4.53,227146,0,Winter,2,52979,31.1,High,34.8,60,0,1,Low,1180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Jama Masjid,Market,4.15,284297,1100,Winter,2,35548,29.5,Medium,33.9,51,1,1,High,2860.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Agra Fort,Religious,4.17,94489,1500,Monsoon,10,47000,19.2,High,23.8,41,1,1,High,2560.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Mehtab Bagh,Entertainment,4.02,89080,600,Winter,12,14258,33.9,Low,20.1,58,0,1,Medium,1250.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Museum,4.5,20997,1100,Winter,2,25911,28.3,Medium,15.8,41,0,0,High,2860.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Akbar's Tomb,Wildlife,3.92,124246,300,Winter,2,26858,48.3,Medium,25.6,42,1,1,Medium,1620.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Taj Museum,Market,4.63,71912,100,Winter,11,10894,6.2,Low,14.9,49,0,1,Low,1020.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mariam's Tomb,Heritage,3.98,46321,50,Summer,5,38495,40.8,Medium,33.7,22,0,1,Low,590.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Ram Bagh,Religious,4.52,73056,50,Monsoon,10,36196,36.9,Medium,29.7,46,1,0,Low,640.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Taj Museum,Heritage,4.38,113777,50,Summer,4,59657,2.7,High,33.9,33,0,1,Low,1380.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Itmad-ud-Daulah,Heritage,4.16,225894,1500,Summer,4,56341,44.0,High,41.9,23,0,0,High,2330.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Mehtab Bagh,Wildlife,4.77,119914,50,Monsoon,10,3828,33.5,Low,10.1,40,1,1,Low,650.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Anguri Bagh,Wildlife,4.67,294910,1500,Winter,12,4563,26.0,Low,33.1,77,0,1,High,2450.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Mehtab Bagh,Market,4.54,251353,100,Monsoon,8,30731,16.8,Medium,30.4,41,1,0,Low,690.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Market,4.58,180006,300,Monsoon,10,50831,26.5,High,22.0,74,0,0,Medium,1130.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Garden,3.87,294530,1500,Summer,4,48026,36.9,High,19.6,52,0,1,High,2190.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Wildlife,4.55,166326,1100,Winter,11,53323,19.8,High,28.3,35,0,0,High,3340.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Mehtab Bagh,Entertainment,4.17,248306,0,Monsoon,10,44845,41.8,High,18.7,70,0,0,Low,650.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Wildlife SOS,Religious,4.76,67812,600,Monsoon,10,44963,40.3,High,24.7,24,1,1,Medium,1940.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Wildlife SOS,Wildlife,4.79,269983,0,Monsoon,7,45619,38.5,High,15.1,79,1,1,Low,990.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Chini Ka Rauza,Museum,4.52,137503,300,Summer,4,39481,14.8,Medium,18.4,54,0,1,Medium,1580.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Anguri Bagh,Garden,4.27,275040,600,Summer,6,51733,4.2,High,25.6,75,0,1,Medium,2170.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Agra Fort,Garden,3.95,22073,0,Winter,11,32682,18.0,Medium,38.8,51,1,0,Low,1060.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mehtab Bagh,Museum,4.23,116487,1100,Monsoon,7,7432,25.2,Low,41.3,88,0,0,High,1170.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Wildlife SOS,Entertainment,4.17,67292,300,Monsoon,8,18376,10.0,Medium,10.7,87,0,1,Medium,1200.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Chini Ka Rauza,Museum,4.42,211487,600,Summer,6,35340,43.1,Medium,33.1,60,0,1,Medium,1180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Taj Mahal,Heritage,3.89,214093,50,Winter,2,5648,22.0,Low,14.5,41,1,0,Low,650.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Agra Fort,Garden,4.75,74286,1100,Winter,2,10535,39.6,Low,13.6,78,1,0,High,2650.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Fatehpur Sikri,Museum,4.02,285852,300,Winter,1,11369,17.2,Low,34.2,34,1,1,Medium,1270.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Itmad-ud-Daulah,Museum,3.98,5781,100,Summer,6,58700,23.1,High,41.5,45,0,0,Low,640.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Heritage,4.31,179023,300,Monsoon,8,25648,20.1,Medium,35.5,58,1,0,Medium,1120.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Chini Ka Rauza,Religious,3.9,142924,100,Winter,2,31450,11.0,Medium,26.7,43,1,1,Low,1120.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Chini Ka Rauza,Wildlife,4.5,273854,0,Summer,5,23038,10.6,Medium,38.7,61,1,1,Low,1100.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Akbar's Tomb,Wildlife,4.15,11530,600,Winter,2,2258,45.0,Low,15.4,52,1,0,Medium,1450.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Jama Masjid,Entertainment,4.7,226796,300,Winter,12,41901,31.1,High,12.7,51,0,1,Medium,2700.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Kalakriti Cultural Show,Market,4.86,161222,600,Monsoon,7,44870,7.0,High,33.2,53,1,1,Medium,1960.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Akbar's Tomb,Garden,3.98,152226,600,Winter,11,11752,5.6,Low,10.9,39,1,1,Medium,1360.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Market,4.87,213347,600,Summer,5,51416,41.1,High,27.3,79,1,0,Medium,1990.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Kalakriti Cultural Show,Garden,4.31,48732,50,Winter,12,48037,41.6,High,20.7,40,1,1,Low,1490.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Wildlife SOS,Market,4.06,23099,50,Winter,1,47096,37.2,High,16.1,76,0,1,Low,1420.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Akbar's Tomb,Heritage,4.69,299746,100,Summer,5,14576,7.2,Low,31.6,85,0,1,Low,750.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Wildlife,3.98,43547,300,Monsoon,7,57296,42.0,High,18.9,82,0,1,Medium,1360.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Wildlife SOS,Heritage,4.2,107932,100,Summer,6,11528,15.9,Low,30.9,33,1,1,Low,540.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Museum,4.67,296660,1500,Monsoon,9,12449,32.9,Low,38.0,42,0,0,High,1250.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Agra Fort,Market,4.05,91516,1100,Summer,6,48738,48.9,High,13.5,44,1,1,High,3030.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Luxury
+Anguri Bagh,Garden,4.11,285495,0,Summer,6,55330,48.7,High,36.4,38,0,1,Low,810.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mehtab Bagh,Entertainment,4.48,278146,300,Monsoon,7,15686,27.1,Medium,30.3,33,1,1,Medium,1110.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Entertainment,3.91,142888,300,Summer,4,49192,41.4,High,12.4,78,1,1,Medium,1580.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Chini Ka Rauza,Wildlife,4.79,281993,0,Winter,11,42572,30.1,High,38.6,74,1,0,Low,1730.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Anguri Bagh,Heritage,4.44,54812,600,Winter,12,15615,41.7,Medium,29.2,52,0,0,Medium,1680.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Chini Ka Rauza,Entertainment,4.54,276312,50,Monsoon,9,51879,47.8,High,10.8,66,1,1,Low,990.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Akbar's Tomb,Wildlife,4.17,132795,600,Monsoon,9,18789,30.7,Medium,30.2,39,0,0,Medium,790.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Wildlife,4.36,235147,1100,Monsoon,7,32795,24.9,Medium,30.9,85,1,1,High,2100.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Kalakriti Cultural Show,Museum,4.36,45197,1100,Monsoon,9,54888,1.1,High,11.3,25,1,0,High,3890.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Ram Bagh,Religious,4.32,116032,600,Winter,12,44604,24.6,High,16.3,54,1,0,Medium,2060.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Mehtab Bagh,Heritage,4.74,255736,1100,Summer,6,19543,2.8,Medium,13.5,58,0,0,High,2770.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Taj Mahal,Market,4.12,187024,600,Monsoon,10,6912,31.2,Low,13.6,70,0,0,Medium,750.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Jama Masjid,Heritage,4.34,235893,100,Monsoon,7,23386,7.4,Medium,18.8,20,1,1,Low,900.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Fatehpur Sikri,Wildlife,4.8,191356,600,Monsoon,8,46299,34.1,High,19.5,88,1,0,Medium,1650.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Kalakriti Cultural Show,Market,4.59,139832,1500,Monsoon,7,3875,34.6,Low,13.7,52,0,1,High,1480.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Agra Fort,Entertainment,4.46,104239,300,Monsoon,3,31808,4.5,Medium,12.6,34,0,0,Medium,1310.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Museum,4.51,146130,600,Monsoon,9,11101,32.2,Low,39.2,58,1,0,Medium,790.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mehtab Bagh,Market,4.62,166445,100,Winter,11,8031,49.6,Low,36.2,60,1,1,Low,1030.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Religious,3.89,167777,600,Winter,1,11428,40.6,Low,16.9,44,0,1,Medium,1250.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Market,4.23,153586,50,Winter,12,57715,34.0,High,18.8,72,1,1,Low,1650.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Anguri Bagh,Wildlife,4.68,153930,100,Winter,12,15467,29.4,Medium,34.3,42,1,0,Low,1300.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Wildlife SOS,Religious,3.83,133379,0,Monsoon,9,44903,19.4,High,15.3,56,0,1,Low,710.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Heritage,4.84,207514,600,Winter,1,54425,32.6,High,30.4,62,0,0,Medium,2250.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Kalakriti Cultural Show,Market,4.14,289996,50,Winter,11,13951,11.7,Low,41.6,84,0,1,Low,940.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Mahal,Entertainment,4.33,155871,100,Winter,2,30226,48.2,Medium,22.3,46,1,1,Low,1230.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Kalakriti Cultural Show,Religious,4.23,120598,600,Monsoon,10,55161,45.1,High,13.7,61,1,0,Medium,1450.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Fatehpur Sikri,Museum,4.46,207747,0,Summer,6,20800,5.3,Medium,29.4,36,0,1,Low,910.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Akbar's Tomb,Wildlife,3.97,7352,600,Summer,5,12913,9.2,Low,17.9,70,0,1,Medium,1040.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Entertainment,3.99,5340,1100,Monsoon,3,18766,14.2,Medium,40.9,87,0,0,High,1650.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Sadar Bazaar,Museum,4.9,42772,1500,Monsoon,8,28762,11.2,Medium,35.0,43,1,0,High,2350.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Itmad-ud-Daulah,Museum,3.96,85388,0,Summer,5,37428,27.6,Medium,17.3,83,0,0,Low,510.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Religious,4.39,81021,600,Summer,6,46789,39.7,High,14.0,75,1,0,Medium,1630.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Anguri Bagh,Garden,4.87,71418,100,Winter,12,39529,49.1,Medium,25.5,89,0,0,Low,900.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Wildlife SOS,Wildlife,4.37,269598,1500,Summer,6,53098,26.1,High,25.8,70,0,1,High,2550.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Kalakriti Cultural Show,Garden,4.71,11142,1500,Winter,12,53971,40.5,High,25.2,64,0,0,High,3760.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Taj Mahal,Heritage,3.87,185005,100,Monsoon,8,4490,2.5,Low,41.1,80,0,0,Low,500.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Agra Fort,Market,4.59,123325,50,Summer,6,24313,32.0,Medium,30.6,85,0,1,Low,750.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Fatehpur Sikri,Market,4.67,294954,100,Monsoon,9,58689,34.2,High,36.5,49,0,0,Low,680.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Mahal,Wildlife,4.5,261910,600,Monsoon,9,22620,37.9,Medium,34.6,20,1,0,Medium,970.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Agra Fort,Museum,4.24,26281,1100,Monsoon,8,50511,34.7,High,10.8,22,1,1,High,2820.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Taj Museum,Entertainment,3.81,210157,50,Winter,2,17271,6.5,Medium,36.9,35,1,1,Low,1160.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Agra Fort,Garden,4.24,15350,1500,Monsoon,10,37323,43.3,Medium,22.8,74,0,1,High,1530.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Taj Museum,Museum,4.73,134936,0,Summer,5,24173,49.0,Medium,29.3,72,0,0,Low,690.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Chini Ka Rauza,Market,4.59,43333,50,Winter,1,17369,41.3,Medium,27.7,39,1,1,Low,1340.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Anguri Bagh,Garden,4.06,19743,1500,Winter,12,48101,28.6,High,13.8,78,0,1,High,3220.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Luxury
+Agra Fort,Wildlife,3.97,151721,50,Monsoon,7,9927,31.8,Low,11.7,68,0,0,Low,400.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mariam's Tomb,Heritage,4.66,204775,1100,Monsoon,10,28917,44.9,Medium,28.7,27,0,1,High,1650.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Itmad-ud-Daulah,Wildlife,3.89,239104,0,Monsoon,9,7738,14.2,Low,37.0,63,1,1,Low,490.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Museum,4.28,138296,1100,Monsoon,3,50695,48.2,High,12.9,77,0,1,High,2280.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Taj Museum,Heritage,4.5,290622,50,Winter,12,8318,9.2,Low,32.8,32,0,0,Low,860.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Ram Bagh,Wildlife,4.85,116022,0,Winter,11,11821,14.2,Low,25.2,31,0,1,Low,1050.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Taj Mahal,Entertainment,4.85,155043,0,Summer,6,3378,23.4,Low,16.7,32,1,0,Low,650.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Museum,Wildlife,4.03,25808,1100,Winter,2,32154,36.8,Medium,30.7,64,0,1,High,3070.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Luxury
+Chini Ka Rauza,Museum,4.61,250739,300,Summer,4,21604,34.4,Medium,25.0,84,1,0,Medium,1290.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Sadar Bazaar,Religious,4.53,293816,1100,Monsoon,3,12293,26.3,Low,18.6,72,1,1,High,1500.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Taj Museum,Entertainment,4.17,179037,0,Summer,6,41779,47.5,High,11.0,22,0,1,Low,940.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Wildlife,4.09,17828,100,Summer,6,33128,48.2,Medium,26.6,84,1,0,Low,640.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Museum,4.37,269889,300,Winter,1,5866,29.2,Low,12.4,66,1,0,Medium,1320.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Agra Fort,Entertainment,4.28,297575,600,Summer,6,31336,38.9,Medium,26.6,76,1,1,Medium,1150.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Kalakriti Cultural Show,Entertainment,4.4,69110,100,Summer,4,22936,27.8,Medium,36.6,64,1,0,Low,630.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Mehtab Bagh,Religious,4.83,92265,300,Monsoon,9,54428,37.6,High,25.2,23,1,1,Medium,1960.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Chini Ka Rauza,Museum,4.38,214329,100,Summer,5,57835,39.1,High,16.6,76,1,0,Low,1050.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Wildlife SOS,Religious,3.96,191823,300,Monsoon,3,56254,9.0,High,30.6,84,0,0,Medium,1390.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Market,4.6,23990,1500,Monsoon,8,16824,34.8,Medium,32.1,24,1,1,High,2090.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Chini Ka Rauza,Religious,3.95,212793,1100,Monsoon,8,53098,38.3,High,21.3,40,1,0,High,1960.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Akbar's Tomb,Market,4.64,298577,1100,Summer,6,3932,23.5,Low,27.9,25,0,1,High,1410.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Entertainment,4.54,160344,100,Winter,11,28956,26.8,Medium,22.5,89,0,1,Low,990.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mehtab Bagh,Religious,4.89,232135,100,Winter,12,17449,26.6,Medium,17.0,37,0,0,Low,1060.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Jama Masjid,Market,3.81,133389,300,Summer,6,2619,39.8,Low,39.1,36,0,0,Medium,740.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Itmad-ud-Daulah,Garden,4.63,221204,50,Winter,2,10199,38.9,Low,19.9,84,0,0,Low,780.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Mahal,Religious,4.42,92893,600,Summer,4,43045,30.6,High,36.7,55,0,1,Medium,1430.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Garden,3.85,68227,50,Winter,11,22022,36.7,Medium,13.1,46,0,0,Low,940.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Wildlife,4.79,45695,1500,Monsoon,10,27242,47.8,Medium,25.8,86,1,1,High,2390.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Itmad-ud-Daulah,Market,3.86,131310,100,Monsoon,3,22313,18.5,Medium,35.2,72,0,1,Low,560.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mehtab Bagh,Heritage,4.79,160801,600,Winter,2,32099,6.0,Medium,26.2,60,0,0,Medium,2080.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Heritage,3.96,39540,0,Winter,1,21164,22.1,Medium,33.0,75,0,0,Low,830.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Wildlife,4.72,71668,300,Monsoon,10,16534,44.8,Medium,40.3,59,0,0,Medium,950.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Wildlife,4.32,287844,0,Monsoon,7,44351,17.2,High,37.4,47,1,0,Low,800.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Kalakriti Cultural Show,Wildlife,4.83,183048,100,Monsoon,10,27966,40.7,Medium,36.7,80,1,1,Low,860.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Museum,Garden,3.97,127808,0,Summer,4,8614,3.2,Low,19.3,88,0,1,Low,570.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Itmad-ud-Daulah,Market,3.8,270976,300,Monsoon,9,16901,18.7,Medium,33.1,59,0,0,Medium,730.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Akbar's Tomb,Entertainment,4.05,43578,1100,Summer,4,24318,10.4,Medium,19.9,55,0,0,High,1690.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Itmad-ud-Daulah,Entertainment,4.47,197029,1100,Monsoon,7,15156,35.9,Medium,36.1,76,1,1,High,1800.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Kalakriti Cultural Show,Museum,4.25,131479,1100,Summer,6,30884,27.6,Medium,14.8,35,0,0,High,1940.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Mariam's Tomb,Garden,3.82,83077,0,Monsoon,10,11168,47.7,Low,11.4,36,1,1,Low,500.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Museum,3.94,147180,1100,Monsoon,9,4800,26.2,Low,26.3,55,0,0,High,1080.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Garden,4.0,203522,1100,Monsoon,8,21456,7.0,Medium,14.0,76,0,1,High,1680.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Kalakriti Cultural Show,Heritage,4.18,173197,300,Monsoon,9,44291,8.7,High,13.8,68,1,1,Medium,1750.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Mariam's Tomb,Entertainment,4.4,110410,50,Monsoon,7,46814,25.8,High,22.4,87,1,0,Low,850.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Religious,3.94,271317,50,Summer,4,28400,48.5,Medium,24.0,23,1,0,Low,590.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Museum,Religious,4.4,146650,600,Summer,6,20624,16.1,Medium,25.4,32,1,1,Medium,1320.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Religious,4.24,9986,100,Monsoon,3,3481,40.6,Low,31.7,63,0,1,Low,440.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Ram Bagh,Market,4.35,291479,1500,Monsoon,3,23074,31.8,Medium,17.9,31,1,0,High,1910.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Kalakriti Cultural Show,Entertainment,4.25,253709,0,Winter,11,59860,36.9,High,22.9,78,0,1,Low,1350.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Agra Fort,Heritage,4.55,293193,1100,Monsoon,3,20990,19.7,Medium,41.4,73,0,0,High,1450.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Market,4.26,127332,300,Monsoon,7,25580,16.9,Medium,40.1,76,1,1,Medium,1120.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Anguri Bagh,Entertainment,4.0,242113,600,Monsoon,10,27917,28.2,Medium,16.1,60,0,0,Medium,900.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Taj Mahal,Wildlife,4.09,50833,50,Monsoon,7,34088,37.3,Medium,30.2,43,1,1,Low,670.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Garden,4.45,99876,1500,Winter,11,32949,4.3,Medium,23.8,39,1,0,High,4850.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Mehtab Bagh,Religious,4.09,249629,100,Winter,2,36510,28.6,Medium,24.4,67,1,0,Low,1060.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Kalakriti Cultural Show,Wildlife,4.46,34084,300,Winter,11,11280,6.7,Low,24.4,72,0,0,Medium,1260.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Akbar's Tomb,Religious,4.02,268957,300,Summer,5,59953,19.3,High,11.6,84,0,0,Medium,1100.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Museum,4.4,269064,50,Winter,1,13683,36.6,Low,29.8,51,1,1,Low,930.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Heritage,3.81,83513,100,Monsoon,10,52931,37.7,High,39.3,47,0,0,Low,550.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Entertainment,4.6,95009,100,Winter,11,31943,12.2,Medium,27.5,60,1,1,Low,1500.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Entertainment,4.52,48764,1500,Monsoon,8,3134,37.2,Low,10.4,82,0,0,High,1410.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Anguri Bagh,Entertainment,4.07,117935,100,Winter,11,10252,21.8,Low,16.9,52,0,1,Low,740.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Agra Fort,Market,4.72,162221,1500,Monsoon,7,6370,25.2,Low,19.1,65,0,1,High,1390.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Akbar's Tomb,Heritage,4.61,87409,0,Monsoon,7,25624,11.1,Medium,35.6,58,0,1,Low,810.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Heritage,4.75,148927,100,Summer,6,37585,31.9,Medium,17.9,79,1,1,Low,860.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Wildlife,4.51,10668,1500,Winter,2,49195,21.6,High,26.0,30,1,0,High,4150.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Luxury
+Taj Museum,Wildlife,4.35,106948,100,Summer,6,31493,2.4,Medium,16.7,20,0,0,Low,1010.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Market,4.25,298925,600,Winter,2,7103,26.3,Low,35.2,40,1,0,Medium,1260.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Fatehpur Sikri,Entertainment,4.29,255819,600,Summer,4,34963,46.3,Medium,24.2,42,0,0,Medium,1180.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Museum,Museum,4.71,247998,1100,Monsoon,10,4591,40.7,Low,35.2,68,1,1,High,1850.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Jama Masjid,Heritage,3.91,136208,1100,Winter,1,50114,41.6,High,21.2,60,1,0,High,3220.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Luxury
+Wildlife SOS,Museum,4.18,226135,100,Winter,1,49517,22.5,High,29.5,48,0,0,Low,1010.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Jama Masjid,Entertainment,4.05,190388,0,Summer,4,46278,1.1,High,33.0,25,1,1,Low,1200.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Anguri Bagh,Market,3.89,75269,100,Summer,6,33135,44.7,Medium,17.7,29,0,1,Low,530.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Fatehpur Sikri,Wildlife,4.37,266798,1500,Winter,2,5630,20.2,Low,17.5,34,1,1,High,2210.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Ram Bagh,Religious,4.26,41320,100,Monsoon,9,37010,35.1,Medium,32.5,84,0,1,Low,640.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Agra Fort,Religious,4.43,205796,1500,Summer,6,34972,35.1,Medium,25.9,80,0,0,High,1590.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Ram Bagh,Garden,4.03,63692,50,Winter,1,17810,11.0,Medium,26.2,72,0,0,Low,960.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Anguri Bagh,Heritage,3.88,55940,100,Winter,11,42142,44.4,High,17.1,45,1,1,Low,1510.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Chini Ka Rauza,Market,4.57,254664,600,Winter,12,35272,43.8,Medium,16.5,70,1,0,Medium,1610.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Jama Masjid,Market,4.7,123696,600,Monsoon,3,6994,1.7,Low,23.1,76,1,1,Medium,1490.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Fatehpur Sikri,Garden,4.77,7763,1500,Monsoon,8,57480,37.4,High,37.1,76,0,0,High,2140.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Garden,4.28,181348,100,Summer,6,28345,16.7,Medium,17.0,73,1,1,Low,700.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Ram Bagh,Religious,4.21,27010,300,Monsoon,7,24387,3.2,Medium,21.2,49,0,1,Medium,1500.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Anguri Bagh,Heritage,3.81,225283,50,Monsoon,9,57612,6.1,High,11.6,55,1,0,Low,910.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Wildlife SOS,Garden,4.37,106158,50,Summer,5,13763,7.9,Low,31.5,83,1,0,Low,720.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Museum,4.01,128099,1100,Winter,12,37740,8.8,Medium,18.3,22,0,1,High,3370.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Wildlife SOS,Wildlife,4.44,293213,1100,Monsoon,10,58233,16.0,High,23.3,30,1,1,High,2940.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Ram Bagh,Religious,4.07,277769,1100,Monsoon,9,12973,45.5,Low,26.2,21,1,1,High,1330.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Garden,4.53,248056,1100,Monsoon,7,30453,27.1,Medium,30.4,86,1,0,High,1730.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Taj Mahal,Market,4.31,70133,600,Winter,12,2922,30.2,Low,18.5,72,0,0,Medium,1240.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Museum,4.01,30939,50,Monsoon,7,22324,37.6,Medium,14.8,27,0,0,Low,570.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Market,4.26,161255,100,Summer,6,7710,28.3,Low,11.2,69,1,1,Low,670.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Chini Ka Rauza,Market,4.37,103046,600,Winter,11,14742,49.8,Low,36.4,21,1,0,Medium,1310.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Taj Mahal,Market,3.9,80403,100,Summer,6,35724,37.7,Medium,35.8,86,0,0,Low,550.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Museum,4.86,253724,100,Winter,1,27525,28.7,Medium,20.0,67,0,0,Low,1130.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Akbar's Tomb,Market,4.49,172679,100,Monsoon,8,25993,28.6,Medium,30.0,29,0,0,Low,560.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Entertainment,4.29,38340,100,Monsoon,3,58984,12.2,High,29.1,43,0,1,Low,1060.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Agra Fort,Museum,4.38,206604,100,Winter,12,24164,49.1,Medium,30.8,61,1,1,Low,1310.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Chini Ka Rauza,Market,4.84,298052,50,Winter,11,21610,34.2,Medium,21.9,40,1,0,Low,1170.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Jama Masjid,Heritage,4.57,89425,1100,Winter,11,12066,37.6,Low,35.9,84,0,1,High,2460.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Sadar Bazaar,Market,4.44,134744,600,Summer,6,23133,4.0,Medium,31.9,52,0,0,Medium,1630.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Kalakriti Cultural Show,Museum,4.3,140699,1100,Winter,12,49269,27.3,High,25.6,32,0,1,High,3290.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Itmad-ud-Daulah,Heritage,4.51,291133,50,Summer,6,44570,30.0,High,21.4,41,1,1,Low,1210.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Garden,4.47,30517,1100,Winter,1,24250,11.4,Medium,37.6,75,1,0,High,3680.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Luxury
+Itmad-ud-Daulah,Museum,4.77,200490,100,Monsoon,8,53411,11.6,High,32.1,76,1,0,Low,1200.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mariam's Tomb,Entertainment,4.18,10750,300,Summer,4,15232,33.8,Medium,38.5,48,0,1,Medium,1050.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Kalakriti Cultural Show,Garden,4.26,122305,50,Winter,2,27338,24.0,Medium,18.6,29,1,1,Low,1290.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Mariam's Tomb,Entertainment,4.87,70149,0,Summer,4,16119,6.6,Medium,10.3,42,1,0,Low,930.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Anguri Bagh,Entertainment,3.94,258347,600,Monsoon,8,19420,4.1,Medium,16.7,23,0,1,Medium,1130.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Akbar's Tomb,Museum,3.97,180745,1500,Monsoon,8,25926,35.6,Medium,29.8,81,0,1,High,1800.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Akbar's Tomb,Garden,4.13,195359,100,Monsoon,8,57211,14.4,High,25.6,36,0,0,Low,720.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Museum,4.7,257084,50,Monsoon,10,51928,10.3,High,21.1,37,0,1,Low,970.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Ram Bagh,Heritage,4.15,257734,1500,Monsoon,10,23158,28.6,Medium,34.5,59,1,1,High,2200.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Kalakriti Cultural Show,Entertainment,4.32,216144,1500,Winter,2,38683,24.7,Medium,36.8,67,1,1,High,3760.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Jama Masjid,Museum,4.26,248935,1100,Summer,4,37303,10.6,Medium,40.4,25,0,0,High,2110.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Chini Ka Rauza,Wildlife,4.76,287933,300,Monsoon,10,24523,28.1,Medium,21.9,51,0,1,Medium,1180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mariam's Tomb,Market,4.0,59722,300,Monsoon,8,52818,10.0,High,36.4,41,1,0,Medium,1500.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Akbar's Tomb,Museum,4.21,161877,100,Monsoon,8,29529,19.0,Medium,12.8,68,0,0,Low,510.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Museum,Museum,3.99,155872,1500,Summer,5,28910,11.7,Medium,38.0,41,1,0,High,2110.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Taj Museum,Museum,4.67,46235,300,Monsoon,10,29340,12.4,Medium,18.5,20,0,0,Medium,1250.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Garden,4.81,91124,1500,Monsoon,8,13949,30.9,Low,39.6,78,0,0,High,1430.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Heritage,4.64,87806,50,Winter,12,12997,22.1,Low,29.1,32,1,1,Low,1030.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Market,3.99,297820,1100,Winter,2,49764,3.2,High,30.7,34,0,1,High,5310.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Luxury
+Wildlife SOS,Wildlife,3.86,126757,0,Summer,5,3848,22.5,Low,36.9,20,1,0,Low,420.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Garden,4.17,286836,1100,Monsoon,9,15304,30.8,Medium,19.0,81,1,0,High,1760.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Kalakriti Cultural Show,Garden,4.63,118502,0,Monsoon,3,52656,12.6,High,31.7,59,0,1,Low,880.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Akbar's Tomb,Market,4.15,161140,100,Winter,2,6917,5.3,Low,19.0,30,1,0,Low,920.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Religious,4.53,46830,300,Winter,2,12234,31.0,Low,31.7,47,1,1,Medium,1510.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Jama Masjid,Entertainment,4.36,213547,50,Monsoon,3,31964,1.5,Medium,32.9,79,1,0,Low,1030.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Wildlife SOS,Wildlife,3.96,231999,100,Monsoon,3,6891,13.8,Low,21.0,59,0,0,Low,430.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Garden,4.02,218175,300,Summer,4,5358,8.4,Low,41.0,44,0,1,Medium,840.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Garden,4.32,212849,0,Monsoon,8,11497,32.7,Low,18.7,86,1,0,Low,430.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Fatehpur Sikri,Garden,3.86,185494,100,Winter,11,14392,33.5,Low,23.2,53,0,0,Low,670.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Agra Fort,Wildlife,4.8,156638,1500,Winter,12,8511,14.3,Low,16.1,49,0,1,High,2930.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Itmad-ud-Daulah,Heritage,4.71,82525,600,Summer,4,8589,24.8,Low,13.7,34,1,1,Medium,950.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Anguri Bagh,Wildlife,3.98,30464,50,Monsoon,9,18260,18.4,Medium,11.4,66,0,1,Low,500.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Kalakriti Cultural Show,Garden,4.7,211486,100,Summer,5,58561,28.5,High,40.2,80,1,0,Low,1080.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Wildlife SOS,Entertainment,4.31,248767,100,Summer,5,36028,29.7,Medium,17.2,78,1,1,Low,690.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Wildlife,4.52,285539,300,Monsoon,3,39707,43.8,Medium,35.3,82,1,0,Medium,1240.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Museum,Market,4.88,122192,1500,Winter,12,54958,39.3,High,17.7,53,0,0,High,4090.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Luxury
+Mehtab Bagh,Heritage,4.38,227820,1500,Winter,12,20816,13.4,Medium,28.5,73,1,0,High,3140.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Mariam's Tomb,Heritage,4.33,52111,1100,Summer,6,22142,3.5,Medium,27.8,32,0,1,High,2420.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Mahal,Market,4.42,242069,1500,Summer,6,51223,40.6,High,36.4,46,0,0,High,2710.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Mariam's Tomb,Entertainment,4.83,149341,50,Monsoon,8,59136,21.6,High,29.3,66,0,1,Low,860.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Market,4.52,241304,0,Summer,6,6621,42.4,Low,17.2,63,0,0,Low,470.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Museum,3.85,94424,100,Winter,11,28514,12.3,Medium,31.8,67,1,1,Low,1340.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Ram Bagh,Entertainment,4.79,174024,100,Winter,1,39663,37.8,Medium,27.0,33,0,1,Low,1280.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Mariam's Tomb,Museum,4.41,140899,1100,Summer,4,15699,21.5,Medium,15.4,85,0,0,High,2080.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Akbar's Tomb,Museum,4.09,270702,600,Winter,11,52113,44.4,High,39.9,76,1,0,Medium,2350.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Anguri Bagh,Garden,4.38,152878,300,Summer,6,46641,41.4,High,14.7,88,1,1,Medium,1680.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Ram Bagh,Garden,4.22,98078,1100,Winter,12,43247,22.3,High,18.0,25,1,1,High,3690.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Luxury
+Kalakriti Cultural Show,Museum,4.71,176103,300,Monsoon,3,23438,20.4,Medium,33.3,24,1,1,Medium,1400.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Ram Bagh,Market,4.84,287579,1100,Monsoon,3,16191,31.3,Medium,24.5,22,0,1,High,2000.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Sadar Bazaar,Museum,4.27,216194,0,Winter,1,27416,9.9,Medium,29.9,66,0,0,Low,1050.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mehtab Bagh,Museum,3.98,168052,1500,Monsoon,9,21480,40.1,Medium,33.2,77,1,0,High,1890.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mariam's Tomb,Heritage,4.53,144379,50,Monsoon,9,44761,12.5,High,10.8,40,1,0,Low,920.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Museum,4.05,10695,50,Winter,1,49947,2.8,High,39.7,35,0,0,Low,1590.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Agra Fort,Religious,4.6,84211,100,Summer,5,27006,13.1,Medium,32.3,79,0,1,Low,740.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Market,3.87,140758,1500,Winter,2,16407,45.3,Medium,22.0,65,0,1,High,2560.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Sadar Bazaar,Wildlife,4.69,218456,300,Winter,11,27095,46.6,Medium,13.1,47,1,0,Medium,1670.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Mariam's Tomb,Wildlife,3.89,290071,1100,Summer,5,52121,33.5,High,37.9,56,0,0,High,1840.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Mariam's Tomb,Wildlife,3.98,58311,600,Summer,4,25862,8.5,Medium,14.8,89,0,1,Medium,1100.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Agra Fort,Market,3.86,25323,1100,Winter,2,18428,17.5,Medium,35.7,62,1,1,High,3100.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Luxury
+Taj Museum,Wildlife,4.17,100598,300,Summer,6,47896,12.3,High,23.2,89,1,0,Medium,1910.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Mariam's Tomb,Heritage,4.54,46347,50,Summer,4,20257,3.2,Medium,31.0,56,1,1,Low,1210.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Entertainment,3.89,125617,0,Winter,12,55865,25.7,High,13.8,50,1,0,Low,1420.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Entertainment,4.88,267431,50,Monsoon,3,22666,21.1,Medium,23.7,79,1,0,Low,700.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Anguri Bagh,Museum,4.27,36831,0,Summer,5,39770,28.3,Medium,34.9,45,0,1,Low,640.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Museum,4.78,88291,0,Winter,1,39422,11.3,Medium,34.5,21,1,1,Low,1690.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Mehtab Bagh,Wildlife,3.94,114863,50,Monsoon,3,48250,48.2,High,14.3,86,1,0,Low,700.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Mahal,Market,4.64,150281,300,Winter,2,17029,22.0,Medium,18.8,44,1,0,Medium,2170.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Wildlife,4.06,38783,0,Monsoon,10,43513,13.3,High,30.8,41,0,1,Low,760.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Religious,4.61,48169,50,Winter,11,46632,46.5,High,20.6,29,1,0,Low,1680.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Agra Fort,Wildlife,4.49,33992,100,Monsoon,7,17995,36.5,Medium,25.8,21,0,0,Low,500.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Anguri Bagh,Garden,4.45,37083,600,Winter,12,47926,25.5,High,12.2,37,1,1,Medium,2920.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Agra Fort,Garden,3.97,141645,300,Winter,12,15731,36.6,Medium,35.1,80,1,1,Medium,1810.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Chini Ka Rauza,Heritage,4.48,85165,100,Summer,4,19046,1.1,Medium,18.7,78,0,1,Low,1160.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Religious,3.82,83533,300,Monsoon,7,48416,33.6,High,27.8,65,1,0,Medium,1080.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Sadar Bazaar,Heritage,4.31,38377,600,Monsoon,9,45116,44.8,High,30.6,62,0,0,Medium,1230.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mariam's Tomb,Religious,4.41,108533,1100,Winter,1,53389,27.5,High,37.2,54,0,0,High,3970.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Taj Museum,Market,4.22,39753,600,Monsoon,9,23316,20.0,Medium,17.7,20,1,1,Medium,1170.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Jama Masjid,Religious,4.89,55519,100,Monsoon,7,51052,5.3,High,12.1,39,1,0,Low,1160.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Mahal,Museum,4.32,291848,0,Monsoon,10,31377,34.0,Medium,31.8,48,1,0,Low,680.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Mahal,Religious,3.94,10594,300,Winter,12,9371,29.1,Low,18.2,58,1,0,Medium,1200.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Religious,3.9,240707,0,Summer,6,48165,16.1,High,25.7,62,0,1,Low,840.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Garden,3.92,61396,300,Monsoon,10,55384,5.2,High,11.8,58,0,1,Medium,1470.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Museum,4.06,51121,100,Monsoon,7,17882,3.0,Medium,25.9,83,1,1,Low,1060.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Market,4.48,6466,300,Winter,1,55109,44.8,High,12.4,80,1,0,Medium,2060.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Sadar Bazaar,Garden,4.41,213434,600,Summer,6,23924,2.0,Medium,20.1,32,0,0,Medium,1410.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Akbar's Tomb,Market,4.86,296075,100,Monsoon,9,40367,38.1,High,24.5,30,1,1,Low,1180.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Chini Ka Rauza,Museum,4.15,87666,1500,Monsoon,7,59656,19.5,High,12.0,55,1,1,High,2810.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Fatehpur Sikri,Market,4.9,23157,1100,Winter,12,37315,20.6,Medium,13.7,70,1,1,High,3710.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Luxury
+Kalakriti Cultural Show,Museum,4.29,177275,50,Summer,5,13350,21.3,Low,33.4,60,1,1,Low,610.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Chini Ka Rauza,Museum,4.24,273011,600,Winter,2,35979,9.0,Medium,33.5,62,1,1,Medium,2100.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Mehtab Bagh,Heritage,4.45,102799,600,Monsoon,7,19303,40.3,Medium,27.3,62,0,1,Medium,960.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Anguri Bagh,Heritage,3.99,163223,100,Winter,2,10750,43.6,Low,21.9,56,0,0,Low,630.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Anguri Bagh,Garden,4.35,143442,50,Monsoon,7,53307,45.9,High,21.5,72,0,0,Low,700.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Taj Museum,Heritage,4.89,10209,600,Monsoon,10,8533,36.4,Low,11.3,38,0,1,Medium,900.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mariam's Tomb,Market,3.81,201521,0,Summer,5,8089,40.7,Low,40.4,46,0,0,Low,360.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Akbar's Tomb,Entertainment,4.7,268328,100,Winter,12,36493,18.2,Medium,29.5,63,1,1,Low,1450.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Museum,4.31,234797,600,Winter,11,27785,22.7,Medium,11.5,30,1,0,Medium,2030.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Wildlife,4.35,153929,300,Winter,1,20565,23.8,Medium,24.3,74,0,1,Medium,1810.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Mariam's Tomb,Market,4.47,128099,100,Monsoon,7,44614,24.4,High,10.7,41,1,0,Low,880.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Entertainment,4.11,131202,1500,Monsoon,10,55006,31.6,High,10.4,22,0,1,High,2040.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Sadar Bazaar,Entertainment,3.86,102628,100,Monsoon,3,21522,19.8,Medium,36.9,66,1,0,Low,630.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Itmad-ud-Daulah,Religious,4.43,261008,300,Monsoon,8,8477,48.0,Low,11.6,34,0,1,Medium,840.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Heritage,4.4,281452,300,Summer,6,32720,17.2,Medium,28.9,75,0,0,Medium,960.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Wildlife,3.94,194933,1100,Monsoon,9,58232,9.1,High,11.9,25,0,0,High,2490.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Kalakriti Cultural Show,Heritage,4.82,195285,300,Winter,2,29281,33.9,Medium,15.4,70,1,0,Medium,2170.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Mariam's Tomb,Heritage,4.52,130659,0,Monsoon,8,9235,9.7,Low,13.1,86,1,1,Low,740.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Akbar's Tomb,Museum,3.91,128246,50,Summer,5,44049,29.8,High,13.6,66,0,1,Low,870.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Entertainment,4.49,26650,100,Winter,2,11190,12.8,Low,38.0,64,1,1,Low,1110.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Chini Ka Rauza,Heritage,4.61,191443,1500,Monsoon,3,30379,21.6,Medium,28.5,38,1,0,High,1910.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Mehtab Bagh,Entertainment,4.85,10730,50,Winter,1,34894,21.4,Medium,27.6,73,1,1,Low,1480.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.89,199795,1500,Winter,12,38854,29.0,Medium,23.9,44,0,0,High,3290.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Luxury
+Akbar's Tomb,Museum,4.54,167730,100,Monsoon,3,39782,29.9,Medium,40.0,37,0,0,Low,510.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Entertainment,4.02,108889,100,Monsoon,9,31351,13.5,Medium,25.1,67,1,0,Low,610.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Religious,4.62,217792,1500,Monsoon,9,4580,37.0,Low,29.5,68,0,1,High,1350.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Market,3.87,209827,0,Summer,5,53137,15.1,High,10.2,25,0,0,Low,800.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Market,3.83,270025,100,Summer,6,7622,29.1,Low,11.9,38,1,1,Low,610.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Wildlife,4.37,27499,0,Monsoon,8,53628,25.2,High,13.9,35,1,0,Low,760.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Museum,4.47,32464,0,Monsoon,3,58361,9.9,High,18.6,74,1,1,Low,1160.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Entertainment,4.45,281319,0,Summer,6,8191,9.7,Low,33.1,29,1,0,Low,630.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mehtab Bagh,Garden,3.82,107780,0,Winter,12,51630,1.7,High,30.8,28,0,0,Low,1710.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Wildlife,3.82,142080,300,Winter,1,32966,33.5,Medium,35.8,21,0,0,Medium,1500.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Mehtab Bagh,Garden,4.03,267210,1500,Monsoon,10,9533,3.8,Low,14.4,30,0,0,High,1730.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Taj Museum,Garden,4.35,21932,50,Summer,4,58827,38.1,High,34.3,21,1,1,Low,1030.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Sadar Bazaar,Museum,4.87,180309,50,Monsoon,7,2178,44.4,Low,14.8,50,1,1,Low,590.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Sadar Bazaar,Museum,4.0,270228,50,Winter,1,13110,32.0,Low,33.2,86,1,0,Low,690.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Agra Fort,Religious,4.14,206682,1100,Summer,6,28426,1.3,Medium,26.7,81,1,1,High,2640.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Ram Bagh,Heritage,4.67,6515,1500,Summer,4,50674,42.5,High,15.9,26,1,0,High,3190.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Luxury
+Taj Mahal,Heritage,3.92,25039,50,Summer,6,11947,30.4,Low,25.5,36,0,0,Low,470.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Museum,Museum,4.66,77227,0,Winter,11,19297,47.3,Medium,31.8,44,0,0,Low,1150.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Religious,4.07,77573,50,Monsoon,10,44267,40.3,High,37.6,70,1,1,Low,1000.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Itmad-ud-Daulah,Market,4.06,248015,100,Monsoon,8,44771,15.2,High,35.1,28,0,0,Low,700.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Museum,4.55,197898,1100,Monsoon,8,8380,3.6,Low,33.0,63,0,0,High,1920.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Kalakriti Cultural Show,Religious,4.4,261574,300,Monsoon,10,36980,26.0,Medium,29.3,67,0,1,Medium,1190.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Fatehpur Sikri,Wildlife,4.72,16516,600,Monsoon,3,31086,8.0,Medium,19.7,42,1,1,Medium,1680.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Akbar's Tomb,Market,3.85,282530,1500,Winter,2,39425,31.9,Medium,18.7,22,1,0,High,2480.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Taj Museum,Heritage,4.65,242919,600,Winter,2,12143,49.8,Low,39.2,32,0,1,Medium,1350.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Museum,4.38,159721,50,Winter,12,29125,23.7,Medium,11.1,83,0,0,Low,830.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Akbar's Tomb,Market,4.24,36105,0,Monsoon,8,15668,33.5,Medium,29.1,80,0,1,Low,690.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Entertainment,4.51,110072,100,Winter,2,25824,14.6,Medium,11.5,23,0,0,Low,1170.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Agra Fort,Market,4.14,164379,100,Summer,6,29812,11.0,Medium,23.4,76,1,0,Low,750.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Kalakriti Cultural Show,Wildlife,4.73,181284,1100,Summer,6,45258,4.3,High,33.2,84,0,0,High,3760.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Taj Mahal,Wildlife,4.07,28834,100,Summer,4,45066,31.4,High,33.0,74,1,1,Low,1010.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Market,3.86,245489,0,Winter,2,49116,5.0,High,24.5,62,0,0,Low,1210.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Heritage,4.75,103802,1100,Winter,2,4809,27.2,Low,11.2,37,1,0,High,2200.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Ram Bagh,Market,4.66,124875,1100,Summer,6,30464,43.0,Medium,13.1,40,1,1,High,2550.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Chini Ka Rauza,Religious,4.85,234047,100,Winter,12,46229,17.5,High,36.5,57,1,0,Low,1560.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Akbar's Tomb,Heritage,4.06,239453,1500,Winter,1,38536,15.3,Medium,23.4,49,0,1,High,2930.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Kalakriti Cultural Show,Wildlife,4.16,142152,1500,Monsoon,3,58477,4.0,High,19.5,36,1,1,High,3580.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Jama Masjid,Heritage,3.93,86463,1500,Monsoon,8,26466,17.0,Medium,10.7,20,1,0,High,1840.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Museum,Market,3.99,60514,600,Summer,5,49028,7.8,High,24.1,73,1,1,Medium,1900.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Sadar Bazaar,Heritage,4.83,101426,0,Summer,4,13962,44.5,Low,16.4,53,1,0,Low,620.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mehtab Bagh,Market,4.45,37769,50,Monsoon,7,26700,22.9,Medium,36.6,41,1,0,Low,740.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Heritage,3.93,40897,1100,Summer,6,32930,19.5,Medium,23.2,42,0,1,High,1730.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Taj Museum,Museum,4.87,44886,300,Winter,12,12860,42.8,Low,13.7,88,0,1,Medium,1280.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Jama Masjid,Garden,4.36,13997,1500,Winter,1,22175,39.0,Medium,21.0,86,0,0,High,2270.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Agra Fort,Heritage,4.38,81290,50,Monsoon,9,28655,35.1,Medium,39.6,20,0,1,Low,670.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mehtab Bagh,Market,4.48,140393,1100,Monsoon,7,32435,28.0,Medium,17.7,82,0,1,High,1880.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Fatehpur Sikri,Wildlife,4.45,148933,100,Monsoon,8,18667,11.0,Medium,25.0,77,1,0,Low,830.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Mehtab Bagh,Garden,4.25,25056,1500,Monsoon,7,57739,2.2,High,32.1,44,0,1,High,2890.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Kalakriti Cultural Show,Entertainment,4.02,299311,1100,Summer,6,17479,27.7,Medium,17.4,76,1,1,High,1870.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Chini Ka Rauza,Wildlife,4.14,151768,0,Monsoon,8,55364,29.0,High,28.6,77,0,0,Low,600.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Garden,4.11,95697,600,Monsoon,7,52064,10.6,High,15.3,64,1,0,Medium,1500.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Chini Ka Rauza,Market,3.93,232459,50,Winter,1,41930,37.2,High,29.1,28,0,0,Low,1120.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Kalakriti Cultural Show,Museum,4.05,42394,50,Winter,12,16259,24.9,Medium,32.1,65,1,0,Low,970.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Agra Fort,Entertainment,4.19,16049,100,Monsoon,3,6368,15.7,Low,23.8,75,0,0,Low,400.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Kalakriti Cultural Show,Heritage,4.72,221775,300,Monsoon,7,41779,47.1,High,29.9,65,1,1,Medium,1890.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Ram Bagh,Entertainment,4.23,20896,50,Summer,6,31813,34.0,Medium,24.4,48,0,1,Low,650.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Wildlife,4.62,183986,50,Monsoon,7,38953,30.2,Medium,25.5,64,1,0,Low,690.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Wildlife,4.59,263667,1100,Summer,4,7680,45.0,Low,26.8,32,1,1,High,1950.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Anguri Bagh,Garden,3.94,208675,300,Winter,12,44919,2.9,High,41.3,42,0,1,Medium,2750.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Sadar Bazaar,Garden,4.74,141066,1500,Summer,4,17627,35.3,Medium,37.4,35,0,1,High,2230.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Sadar Bazaar,Entertainment,4.35,8089,300,Summer,6,22659,41.0,Medium,29.1,70,1,0,Medium,1340.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Market,4.76,158956,1500,Summer,4,59786,34.3,High,18.8,22,1,0,High,3330.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Luxury
+Jama Masjid,Entertainment,3.93,194826,600,Summer,5,24469,11.4,Medium,11.3,40,0,0,Medium,1000.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Akbar's Tomb,Garden,4.61,291198,1100,Monsoon,8,45785,46.6,High,26.9,53,0,1,High,2740.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Wildlife SOS,Heritage,4.67,213606,100,Winter,1,22224,28.7,Medium,29.2,32,1,1,Low,1260.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Market,4.87,26584,50,Monsoon,9,52017,10.0,High,20.5,30,0,0,Low,900.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mariam's Tomb,Wildlife,4.25,81411,600,Monsoon,9,2739,10.7,Low,35.8,27,1,0,Medium,920.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Wildlife SOS,Wildlife,4.62,276189,600,Summer,6,20667,18.0,Medium,39.9,26,0,0,Medium,1280.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Market,3.84,166323,1100,Summer,6,20987,42.8,Medium,11.3,25,0,0,High,1580.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Agra Fort,Market,4.16,118783,600,Monsoon,8,23751,9.8,Medium,19.0,58,1,0,Medium,1160.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Kalakriti Cultural Show,Garden,4.63,136827,300,Monsoon,8,57087,6.6,High,18.2,71,1,1,Medium,2020.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Wildlife SOS,Garden,3.93,46139,1100,Monsoon,9,43302,6.8,High,11.4,52,0,1,High,2250.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Agra Fort,Museum,4.23,62939,100,Winter,1,22914,29.3,Medium,28.3,49,1,0,Low,910.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Wildlife SOS,Museum,4.89,119881,50,Summer,4,17577,43.4,Medium,29.2,59,0,1,Low,690.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Religious,4.3,210753,1500,Winter,2,48330,14.8,High,20.2,43,1,0,High,4080.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Chini Ka Rauza,Garden,4.4,213281,1100,Monsoon,9,29829,13.2,Medium,21.0,77,1,0,High,1960.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Sadar Bazaar,Garden,4.62,146900,600,Winter,11,13221,35.1,Low,10.3,26,1,1,Medium,1400.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Wildlife,4.44,160976,1500,Monsoon,7,5044,27.3,Low,16.1,71,0,0,High,1280.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Itmad-ud-Daulah,Market,4.73,22143,1500,Winter,2,3798,38.3,Low,31.6,34,1,1,High,2460.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Itmad-ud-Daulah,Market,4.03,197537,600,Winter,1,22900,49.8,Medium,24.4,59,0,0,Medium,1370.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Kalakriti Cultural Show,Market,4.72,61116,50,Summer,4,34152,1.4,Medium,22.2,28,1,0,Low,1250.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Akbar's Tomb,Wildlife,4.48,87018,600,Summer,6,29105,46.8,Medium,34.0,77,1,0,Medium,1240.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Market,4.49,295886,0,Summer,4,52375,46.3,High,41.9,62,0,0,Low,890.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Akbar's Tomb,Museum,4.24,222394,50,Summer,5,7515,47.8,Low,39.4,55,0,0,Low,420.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Garden,4.49,120260,600,Summer,4,39521,37.3,Medium,27.4,23,0,0,Medium,990.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mariam's Tomb,Entertainment,4.62,261681,300,Winter,2,42563,15.7,High,25.2,58,1,1,Medium,2340.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Mahal,Religious,4.75,295477,50,Winter,11,50885,8.4,High,29.1,57,0,1,Low,1540.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Heritage,4.25,285790,50,Winter,11,13824,34.9,Low,31.2,50,0,1,Low,700.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Religious,4.74,171991,0,Winter,2,7580,43.4,Low,24.6,83,1,1,Low,870.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Wildlife,4.57,196480,50,Monsoon,3,40523,4.4,High,27.6,75,1,0,Low,1100.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Museum,4.71,197718,1500,Monsoon,10,57963,16.3,High,22.9,36,1,0,High,2300.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Taj Museum,Religious,3.99,32043,300,Winter,2,15779,39.2,Medium,25.1,26,0,1,Medium,1550.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Itmad-ud-Daulah,Wildlife,4.83,44236,1500,Winter,11,47833,23.4,High,20.5,88,1,1,High,4400.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Luxury
+Wildlife SOS,Market,4.88,24122,600,Winter,11,57899,48.1,High,30.3,49,0,0,Medium,2170.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Chini Ka Rauza,Heritage,3.82,270660,1100,Summer,5,58490,2.3,High,35.1,52,0,1,High,3180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Luxury
+Ram Bagh,Heritage,4.39,239873,300,Winter,11,13529,26.0,Low,39.1,77,0,0,Medium,1240.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Sadar Bazaar,Museum,4.82,288539,1100,Monsoon,8,35461,44.6,Medium,18.4,40,1,0,High,1760.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Akbar's Tomb,Heritage,4.25,63560,600,Monsoon,3,19794,41.2,Medium,22.6,59,0,0,Medium,1000.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Entertainment,3.87,223547,300,Summer,6,32828,43.6,Medium,25.1,89,0,0,Medium,970.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Taj Museum,Heritage,4.67,67785,100,Monsoon,7,24738,34.3,Medium,28.2,61,1,0,Low,610.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mehtab Bagh,Heritage,3.83,167403,100,Winter,1,28128,11.4,Medium,37.7,58,1,1,Low,1360.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Museum,Wildlife,3.94,12837,300,Summer,6,49299,30.6,High,17.3,70,1,1,Medium,1770.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Itmad-ud-Daulah,Garden,4.89,63123,50,Monsoon,10,10720,42.7,Low,36.2,42,0,0,Low,410.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mariam's Tomb,Wildlife,4.66,186143,300,Monsoon,9,36812,26.2,Medium,35.5,39,0,0,Medium,940.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Taj Mahal,Entertainment,4.06,236226,1100,Winter,1,47158,26.0,High,24.3,65,1,0,High,4020.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Luxury
+Sadar Bazaar,Garden,3.95,34777,300,Winter,11,28183,29.6,Medium,33.0,55,1,1,Medium,1920.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Akbar's Tomb,Religious,4.75,143439,1500,Monsoon,9,15490,47.9,Medium,17.9,49,1,0,High,1820.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Mehtab Bagh,Heritage,4.15,220757,1100,Winter,12,13422,14.4,Low,33.6,57,0,1,High,2230.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mariam's Tomb,Heritage,4.62,272614,300,Winter,1,16953,16.7,Medium,16.2,31,0,1,Medium,1740.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Agra Fort,Garden,4.88,108619,1500,Winter,12,35085,1.1,Medium,37.2,53,1,1,High,5260.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Luxury
+Akbar's Tomb,Entertainment,4.11,144681,300,Monsoon,10,46814,2.5,High,37.0,51,0,0,Medium,1690.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Akbar's Tomb,Market,3.93,131044,0,Monsoon,10,48598,13.4,High,38.1,29,0,1,Low,830.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Wildlife,4.64,228177,0,Summer,6,47772,19.0,High,22.5,23,1,0,Low,1000.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Religious,4.07,194607,1100,Summer,4,17138,14.1,Medium,26.2,59,0,1,High,2330.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Anguri Bagh,Market,4.51,18731,0,Winter,11,35122,32.1,Medium,41.8,71,1,1,Low,1050.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Religious,4.64,80118,100,Winter,11,53638,43.2,High,36.1,31,1,0,Low,1380.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mehtab Bagh,Museum,3.86,199360,600,Monsoon,7,59836,30.9,High,39.3,76,1,1,Medium,1460.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Museum,Religious,4.09,211717,1500,Monsoon,3,36932,28.9,Medium,30.2,53,0,1,High,1850.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Mariam's Tomb,Religious,4.13,8880,1500,Monsoon,7,57711,33.0,High,11.7,44,1,0,High,2280.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Jama Masjid,Heritage,3.98,205598,100,Winter,11,55997,39.0,High,35.9,56,0,1,Low,1230.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Mahal,Market,4.38,73369,1100,Winter,2,11589,5.0,Low,23.9,83,1,0,High,2380.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Religious,4.67,109672,1100,Winter,12,58677,8.1,High,38.1,32,0,1,High,4690.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Kalakriti Cultural Show,Entertainment,4.28,253550,600,Monsoon,7,21091,31.7,Medium,12.4,77,0,0,Medium,940.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Wildlife SOS,Museum,4.79,212397,600,Monsoon,10,22950,41.2,Medium,41.0,45,1,0,Medium,1100.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Heritage,4.5,89146,1500,Summer,6,31443,23.7,Medium,35.3,48,1,0,High,1980.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Taj Mahal,Market,3.88,258478,1500,Monsoon,10,19509,48.8,Medium,12.1,84,0,0,High,1380.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Fatehpur Sikri,Museum,4.88,192877,300,Winter,12,3986,11.4,Low,13.1,83,1,0,Medium,1510.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Chini Ka Rauza,Garden,4.32,106489,300,Winter,2,49779,26.7,High,12.1,89,1,0,Medium,2180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Fatehpur Sikri,Garden,4.19,76356,600,Summer,5,5052,35.3,Low,19.8,45,1,0,Medium,800.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Museum,3.91,117036,100,Winter,11,27523,36.1,Medium,41.1,74,0,0,Low,790.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Agra Fort,Market,4.7,117313,1100,Winter,11,26570,7.7,Medium,40.0,27,0,0,High,2970.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Jama Masjid,Market,4.08,296829,1500,Summer,5,25380,38.2,Medium,11.6,77,1,0,High,2160.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Agra Fort,Heritage,3.9,240161,50,Monsoon,9,32492,36.6,Medium,37.8,56,1,0,Low,600.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Heritage,3.94,239085,300,Monsoon,8,41343,29.1,High,36.2,48,0,0,Medium,1170.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Kalakriti Cultural Show,Wildlife,4.59,227428,600,Winter,12,8697,11.1,Low,21.3,46,1,1,Medium,1990.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Agra Fort,Heritage,4.74,86494,50,Monsoon,9,13689,10.0,Low,13.4,86,1,0,Low,630.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Wildlife SOS,Market,4.66,134529,50,Summer,5,5670,40.7,Low,31.5,39,0,1,Low,490.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Heritage,4.15,232444,300,Winter,1,15036,29.4,Medium,15.3,65,0,0,Medium,1500.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Ram Bagh,Market,3.85,237268,0,Winter,12,7577,38.2,Low,26.0,35,0,0,Low,630.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Market,4.19,228936,1500,Monsoon,9,52755,23.0,High,23.0,29,0,1,High,2370.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Museum,4.19,86110,1500,Monsoon,9,16650,23.4,Medium,18.3,68,1,0,High,1740.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Itmad-ud-Daulah,Museum,4.8,212302,300,Winter,2,12737,34.5,Low,16.1,20,1,1,Medium,1440.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Fatehpur Sikri,Market,4.17,203360,50,Summer,6,4642,40.0,Low,14.5,41,1,0,Low,490.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Museum,Wildlife,3.91,113835,300,Summer,5,9633,18.3,Low,31.0,41,1,0,Medium,780.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mehtab Bagh,Wildlife,3.82,288445,50,Monsoon,7,3620,22.1,Low,26.3,68,0,1,Low,430.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Market,4.55,147182,50,Winter,11,37310,44.5,Medium,18.8,60,0,0,Low,1000.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Garden,4.49,94846,300,Summer,4,32562,29.1,Medium,13.1,51,1,0,Medium,1200.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Mahal,Entertainment,4.61,132904,300,Monsoon,10,38963,43.9,Medium,18.7,48,0,1,Medium,1260.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Anguri Bagh,Heritage,4.59,199716,1500,Summer,6,5932,15.7,Low,24.6,68,1,0,High,1680.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Kalakriti Cultural Show,Market,4.25,50929,1100,Monsoon,3,28028,29.4,Medium,39.2,39,1,1,High,1820.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Chini Ka Rauza,Heritage,3.88,46846,1100,Summer,6,38704,48.3,Medium,39.3,63,1,1,High,1780.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Itmad-ud-Daulah,Market,4.88,145319,0,Summer,5,23058,5.9,Medium,18.7,22,1,0,Low,860.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Market,4.18,263109,100,Monsoon,9,23059,21.4,Medium,15.3,63,0,0,Low,500.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Jama Masjid,Heritage,3.88,77255,1500,Winter,2,18363,39.5,Medium,17.8,88,1,1,High,2680.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Sadar Bazaar,Garden,3.99,47968,50,Monsoon,8,17332,25.5,Medium,14.1,74,0,0,Low,470.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Garden,4.7,264636,1100,Monsoon,9,19194,20.1,Medium,38.5,85,0,0,High,1620.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Garden,3.96,234991,300,Winter,2,40445,32.5,High,18.9,49,1,1,Medium,2100.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Chini Ka Rauza,Museum,4.01,91296,100,Monsoon,9,23252,17.8,Medium,10.6,46,1,1,Low,740.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Wildlife SOS,Religious,4.37,77361,600,Monsoon,3,14454,37.6,Low,14.7,35,0,0,Medium,620.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Wildlife,4.06,171862,600,Monsoon,8,46443,33.8,High,24.3,37,1,0,Medium,1330.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Garden,4.36,201544,0,Monsoon,7,45429,15.3,High,37.8,69,1,1,Low,910.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Ram Bagh,Garden,4.59,241361,0,Winter,11,36550,11.7,Medium,18.0,41,1,1,Low,1670.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Wildlife SOS,Museum,4.49,100335,50,Winter,12,18984,31.5,Medium,24.3,74,0,0,Low,850.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Wildlife,4.74,263789,100,Winter,2,12871,42.9,Low,21.5,83,0,0,Low,740.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Garden,4.14,239955,600,Monsoon,7,47890,13.0,High,33.0,88,0,0,Medium,1570.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Sadar Bazaar,Museum,3.91,16560,50,Winter,2,52468,13.2,High,41.6,41,1,0,Low,1630.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Jama Masjid,Garden,4.5,245270,300,Monsoon,3,47406,12.5,High,10.6,68,1,1,Medium,2070.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Fatehpur Sikri,Garden,3.81,6906,50,Monsoon,8,28140,8.8,Medium,35.3,44,1,0,Low,620.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Itmad-ud-Daulah,Religious,4.14,99968,0,Summer,6,52580,42.4,High,14.5,63,1,1,Low,890.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Heritage,3.9,149258,300,Winter,11,22710,39.8,Medium,16.4,49,0,0,Medium,1460.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Itmad-ud-Daulah,Religious,3.85,34680,50,Summer,5,38766,29.2,Medium,30.6,56,0,1,Low,690.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Sadar Bazaar,Museum,3.96,73322,50,Winter,11,35638,30.4,Medium,20.9,71,0,0,Low,860.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Museum,Wildlife,4.53,205065,0,Summer,6,54127,11.3,High,20.4,86,0,0,Low,1030.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Fatehpur Sikri,Entertainment,4.47,222912,100,Monsoon,3,44274,26.4,High,12.3,41,0,0,Low,710.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Museum,4.7,286396,300,Summer,6,36206,11.1,Medium,33.5,52,1,1,Medium,1830.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Agra Fort,Wildlife,4.7,241403,300,Winter,12,25244,42.8,Medium,37.4,65,1,1,Medium,1920.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Anguri Bagh,Museum,3.94,117113,1500,Winter,12,12929,31.5,Low,21.4,34,1,0,High,1950.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Mariam's Tomb,Entertainment,4.15,94367,50,Summer,6,7424,19.9,Low,23.4,88,1,0,Low,510.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Garden,4.3,118396,1100,Winter,2,31774,25.8,Medium,36.1,36,0,0,High,2620.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Kalakriti Cultural Show,Heritage,4.39,114331,1100,Monsoon,10,57058,40.0,High,20.9,42,1,1,High,2450.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Taj Mahal,Museum,4.24,210728,600,Monsoon,8,12165,29.1,Low,17.6,53,1,0,Medium,700.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Garden,4.65,283026,100,Monsoon,10,7519,9.3,Low,24.7,26,1,0,Low,630.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Wildlife SOS,Market,4.13,279097,100,Winter,12,25535,13.7,Medium,17.8,46,1,0,Low,1120.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Heritage,4.53,53037,100,Winter,12,28579,39.0,Medium,20.8,20,0,1,Low,1090.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Taj Museum,Garden,4.7,41021,1500,Monsoon,10,25341,41.2,Medium,23.7,78,0,0,High,1550.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Wildlife SOS,Heritage,4.06,139585,600,Monsoon,8,40590,48.8,High,22.0,51,1,1,Medium,1440.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Garden,4.57,145179,1100,Summer,5,7993,26.9,Low,16.5,82,0,0,High,1430.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Taj Mahal,Museum,4.6,191770,300,Summer,4,30174,14.9,Medium,22.0,48,1,0,Medium,1300.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Wildlife SOS,Wildlife,4.48,195707,300,Winter,2,59557,46.7,High,30.4,47,1,1,Medium,2500.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Kalakriti Cultural Show,Entertainment,4.66,122174,1100,Winter,11,35329,2.3,Medium,22.9,28,0,0,High,3550.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Mariam's Tomb,Wildlife,3.99,243502,1100,Winter,12,58247,10.2,High,11.0,40,1,0,High,3700.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Mariam's Tomb,Religious,4.34,125811,50,Summer,6,19558,19.2,Medium,18.1,28,0,0,Low,720.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Entertainment,3.96,94031,100,Summer,5,53952,3.7,High,36.8,25,1,1,Low,1270.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Fatehpur Sikri,Wildlife,4.43,153878,1500,Summer,4,4972,11.3,Low,13.7,47,1,1,High,2230.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Anguri Bagh,Heritage,4.13,32909,100,Summer,6,13095,35.2,Low,30.6,53,1,0,Low,480.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mariam's Tomb,Religious,3.97,152776,50,Summer,6,2555,5.6,Low,40.6,42,0,1,Low,590.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Kalakriti Cultural Show,Market,3.9,133041,300,Monsoon,10,12618,17.5,Low,22.9,43,1,1,Medium,860.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Akbar's Tomb,Entertainment,4.24,12642,300,Summer,5,57556,6.1,High,18.6,82,0,1,Medium,1780.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Chini Ka Rauza,Entertainment,4.2,204591,300,Winter,2,57206,19.0,High,13.4,72,1,1,Medium,2440.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Mehtab Bagh,Garden,4.19,27936,1500,Winter,2,44725,45.7,High,27.7,39,0,1,High,3540.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Sadar Bazaar,Religious,4.75,229006,1500,Monsoon,8,36492,11.6,Medium,17.1,38,1,0,High,2260.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Fatehpur Sikri,Garden,3.98,250993,0,Monsoon,9,16195,5.5,Medium,27.8,58,0,0,Low,690.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Kalakriti Cultural Show,Garden,4.4,169052,100,Summer,4,14270,49.5,Low,38.3,49,1,0,Low,610.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Itmad-ud-Daulah,Heritage,4.73,99977,300,Winter,2,30469,43.3,Medium,20.9,21,0,0,Medium,1920.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Agra Fort,Entertainment,4.72,283763,1500,Winter,1,51863,13.5,High,21.7,25,1,0,High,4470.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Luxury
+Ram Bagh,Entertainment,4.36,289928,100,Monsoon,3,25027,11.2,Medium,28.2,88,0,1,Low,780.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Ram Bagh,Heritage,4.3,135466,50,Monsoon,10,52374,36.2,High,41.8,44,0,1,Low,900.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Anguri Bagh,Museum,4.21,63645,100,Monsoon,8,56279,2.1,High,30.2,65,1,1,Low,1150.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Akbar's Tomb,Entertainment,3.81,295655,1500,Winter,11,33467,42.6,Medium,38.4,71,1,1,High,2540.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Taj Museum,Heritage,4.83,107364,600,Winter,1,35172,16.4,Medium,12.7,25,1,0,Medium,2130.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Chini Ka Rauza,Entertainment,3.88,126070,1100,Winter,1,46553,33.8,High,20.1,30,1,1,High,3960.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Luxury
+Chini Ka Rauza,Heritage,4.88,72005,1100,Winter,1,6259,25.9,Low,17.8,75,1,0,High,2820.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Ram Bagh,Market,4.79,104083,100,Summer,4,21276,33.9,Medium,30.3,87,1,1,Low,790.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Jama Masjid,Market,4.57,270785,600,Winter,11,34959,1.4,Medium,26.6,74,0,1,Medium,2760.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Anguri Bagh,Garden,4.85,166100,1500,Monsoon,8,56646,4.2,High,24.9,36,1,0,High,3430.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Luxury
+Mariam's Tomb,Entertainment,4.44,186902,1500,Winter,2,19127,25.7,Medium,36.6,31,0,0,High,2420.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Jama Masjid,Market,4.38,146932,1500,Winter,11,3764,48.4,Low,38.5,24,0,1,High,1970.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Kalakriti Cultural Show,Heritage,4.07,90990,1500,Monsoon,3,43381,25.9,High,41.7,58,0,0,High,2130.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Agra Fort,Market,4.26,171490,0,Monsoon,8,49085,7.9,High,24.2,46,1,1,Low,1120.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Wildlife,4.28,95365,600,Monsoon,10,40931,48.1,High,31.1,27,1,1,Medium,1540.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Itmad-ud-Daulah,Entertainment,4.62,115494,300,Monsoon,9,21899,43.0,Medium,22.7,58,1,1,Medium,1210.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Sadar Bazaar,Heritage,4.64,42381,50,Monsoon,7,26811,23.8,Medium,11.9,73,0,1,Low,740.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Itmad-ud-Daulah,Garden,4.66,63453,1500,Monsoon,8,44986,13.4,High,25.7,89,0,1,High,2800.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Itmad-ud-Daulah,Museum,4.85,105572,1100,Monsoon,9,9213,36.0,Low,18.1,39,0,1,High,1610.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Jama Masjid,Entertainment,4.9,269053,0,Winter,2,14062,15.1,Low,29.3,81,0,1,Low,850.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Ram Bagh,Museum,4.48,212866,1100,Summer,6,25763,18.0,Medium,18.5,49,0,0,High,1780.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Wildlife SOS,Religious,4.57,179124,300,Summer,4,49322,4.5,High,39.9,82,0,1,Medium,2210.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Wildlife SOS,Religious,4.68,288112,1100,Summer,6,19070,46.3,Medium,26.5,73,1,0,High,2080.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Ram Bagh,Religious,4.33,77178,100,Monsoon,3,45310,10.5,High,25.7,37,1,1,Low,1170.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Kalakriti Cultural Show,Museum,4.1,14964,50,Winter,1,31510,21.1,Medium,17.0,55,0,0,Low,880.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Mehtab Bagh,Museum,3.96,103537,0,Monsoon,9,29228,10.9,Medium,12.6,43,0,0,Low,560.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.65,212500,1500,Summer,4,39458,34.5,Medium,11.7,31,1,0,High,2470.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Kalakriti Cultural Show,Museum,4.03,232402,50,Winter,2,12086,31.7,Low,25.1,35,0,0,Low,620.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Itmad-ud-Daulah,Heritage,3.83,172442,1500,Summer,5,46645,18.6,High,37.5,60,1,0,High,2390.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Ram Bagh,Market,3.88,205658,1100,Monsoon,10,17722,44.5,Medium,24.7,38,1,1,High,2030.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Akbar's Tomb,Heritage,4.86,195043,1100,Monsoon,9,48232,35.1,High,31.5,25,1,1,High,3050.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Sadar Bazaar,Religious,4.15,209736,300,Winter,1,34450,38.3,Medium,32.8,36,0,1,Medium,1440.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Museum,Wildlife,4.77,93720,1100,Summer,5,25704,20.8,Medium,31.6,23,1,1,High,2810.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Mehtab Bagh,Entertainment,4.23,27995,0,Summer,6,16605,9.3,Medium,30.4,65,1,1,Low,950.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Ram Bagh,Wildlife,4.82,15514,0,Winter,12,9233,37.2,Low,12.8,41,1,0,Low,850.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Kalakriti Cultural Show,Entertainment,4.12,46548,100,Winter,1,14664,23.2,Low,19.7,82,0,1,Low,650.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Fatehpur Sikri,Museum,4.08,237362,0,Winter,12,21239,27.1,Medium,29.1,83,0,0,Low,950.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Garden,4.08,281835,300,Monsoon,10,12794,10.6,Low,12.8,56,1,0,Medium,930.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Akbar's Tomb,Garden,4.53,241668,1500,Summer,6,25385,10.8,Medium,19.8,89,1,0,High,2550.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Wildlife SOS,Heritage,4.87,287533,100,Winter,12,38009,37.4,Medium,24.0,55,1,0,Low,1340.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Entertainment,4.84,31751,1500,Winter,2,59142,13.5,High,23.0,21,1,0,High,5610.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Luxury
+Fatehpur Sikri,Religious,4.78,84468,300,Summer,6,27179,44.9,Medium,31.9,69,1,0,Medium,1190.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Mariam's Tomb,Garden,4.15,243634,50,Winter,2,54038,16.7,High,14.3,30,0,1,Low,1200.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Ram Bagh,Heritage,4.18,291268,1500,Monsoon,3,4196,38.1,Low,20.6,41,1,1,High,1350.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Taj Mahal,Market,4.51,90283,600,Winter,1,13978,4.1,Low,14.2,43,0,1,Medium,2010.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Akbar's Tomb,Garden,4.38,178805,0,Winter,2,13760,37.9,Low,10.6,48,0,0,Low,610.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Market,4.13,122674,100,Monsoon,7,57283,40.1,High,35.7,66,1,1,Low,900.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Garden,4.19,254084,50,Monsoon,3,34873,15.4,Medium,28.3,71,0,0,Low,590.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Akbar's Tomb,Garden,4.68,174524,100,Winter,1,57651,12.1,High,20.9,28,0,1,Low,1880.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Akbar's Tomb,Garden,3.94,24622,0,Winter,12,10837,5.4,Low,24.0,26,1,0,Low,820.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Religious,4.78,31613,600,Summer,5,5196,30.2,Low,12.9,81,1,0,Medium,1090.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Museum,Heritage,4.69,168347,300,Winter,2,3105,1.5,Low,23.3,23,0,1,Medium,1720.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Taj Museum,Heritage,4.78,62175,50,Winter,2,38015,9.4,Medium,13.6,47,0,0,Low,1330.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Jama Masjid,Entertainment,4.89,220432,300,Monsoon,10,36414,49.6,Medium,23.1,41,1,0,Medium,1080.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Jama Masjid,Museum,3.8,188258,0,Monsoon,8,30549,29.0,Medium,42.0,79,0,0,Low,480.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Mahal,Religious,3.98,135334,50,Winter,12,39032,27.7,Medium,27.9,55,1,0,Low,1070.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mariam's Tomb,Garden,3.92,133027,300,Summer,4,55693,3.4,High,29.3,70,1,1,Medium,1970.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Wildlife SOS,Entertainment,4.45,154457,0,Winter,2,55030,28.1,High,29.2,79,0,1,Low,1250.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Museum,4.84,279541,0,Monsoon,9,37169,21.1,Medium,20.7,84,0,0,Low,670.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Museum,4.08,117150,600,Winter,1,31290,8.3,Medium,13.2,33,0,1,Medium,2010.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Wildlife SOS,Religious,4.67,118096,50,Winter,11,16855,17.4,Medium,20.1,88,1,1,Low,1320.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Heritage,4.68,77833,600,Winter,11,51024,12.5,High,39.8,44,0,0,Medium,2700.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Akbar's Tomb,Museum,4.37,111538,50,Winter,12,49965,37.6,High,17.5,85,1,1,Low,1560.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Sadar Bazaar,Heritage,4.12,172217,600,Summer,5,26078,26.1,Medium,39.4,65,0,1,Medium,1020.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Museum,4.48,95410,300,Summer,6,12131,45.8,Low,15.3,45,1,0,Medium,890.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Religious,4.14,274756,600,Monsoon,10,34069,4.5,Medium,17.3,36,0,0,Medium,1150.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Fatehpur Sikri,Heritage,4.16,129746,1100,Summer,6,42088,45.6,High,30.3,45,1,1,High,3160.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Luxury
+Chini Ka Rauza,Religious,4.06,88990,1500,Monsoon,10,8668,16.4,Low,19.8,47,0,0,High,1150.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Chini Ka Rauza,Entertainment,4.17,9922,0,Summer,5,54335,10.4,High,16.1,59,1,1,Low,1140.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Heritage,4.03,138558,300,Winter,1,12082,42.9,Low,10.2,33,1,1,Medium,1350.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Museum,Heritage,4.36,53380,0,Monsoon,3,16274,24.4,Medium,36.7,33,1,0,Low,740.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Akbar's Tomb,Museum,3.93,115777,50,Monsoon,10,28013,24.6,Medium,31.8,27,0,0,Low,460.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Wildlife,4.05,151320,1100,Summer,6,14786,19.5,Low,38.9,56,1,0,High,1480.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Mehtab Bagh,Religious,4.12,124498,300,Summer,5,8791,33.9,Low,27.0,66,1,1,Medium,950.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Kalakriti Cultural Show,Entertainment,4.42,33876,600,Summer,4,37912,19.7,Medium,19.0,67,1,1,Medium,1400.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Akbar's Tomb,Garden,4.27,61176,600,Monsoon,7,13340,16.5,Low,34.5,29,1,1,Medium,750.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Museum,Garden,4.75,153348,300,Monsoon,9,9310,28.7,Low,34.4,49,1,0,Medium,990.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Religious,4.07,177074,300,Winter,2,7122,23.9,Low,38.4,78,0,0,Medium,1230.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mariam's Tomb,Market,4.36,268456,1100,Winter,11,13595,32.5,Low,19.5,42,1,1,High,2560.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Mahal,Entertainment,3.92,13749,1100,Monsoon,7,19325,21.3,Medium,27.5,48,0,1,High,1680.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Chini Ka Rauza,Wildlife,3.95,183002,50,Summer,6,43621,27.3,High,39.9,65,0,1,Low,930.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Chini Ka Rauza,Museum,4.27,17120,1100,Summer,5,7295,42.9,Low,35.7,84,1,0,High,1610.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Akbar's Tomb,Market,4.44,196848,50,Summer,4,8722,35.6,Low,36.3,84,0,0,Low,430.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Religious,4.21,248768,600,Winter,1,39134,27.1,Medium,10.0,49,1,0,Medium,1770.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Fatehpur Sikri,Heritage,3.98,94110,1500,Monsoon,10,4810,43.4,Low,17.7,47,0,0,High,1140.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Mehtab Bagh,Heritage,4.61,180505,1500,Summer,6,13314,39.8,Low,29.3,62,1,1,High,1760.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Heritage,3.97,6379,300,Monsoon,8,45005,29.8,High,24.3,31,1,1,Medium,1520.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Anguri Bagh,Wildlife,4.75,134560,300,Summer,5,48484,20.3,High,30.7,69,1,0,Medium,1940.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Chini Ka Rauza,Religious,4.66,99488,100,Summer,4,12055,41.6,Low,19.7,38,0,0,Low,570.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Akbar's Tomb,Market,4.78,203017,1100,Winter,2,18365,45.1,Medium,39.1,35,0,1,High,3140.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Mariam's Tomb,Wildlife,4.3,213270,100,Monsoon,8,30743,25.4,Medium,15.0,42,1,1,Low,630.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mariam's Tomb,Entertainment,4.69,210123,1500,Monsoon,10,53936,28.3,High,33.6,83,1,1,High,3260.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Mariam's Tomb,Entertainment,4.13,210463,600,Winter,12,12839,26.7,Low,19.1,29,0,0,Medium,1220.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Sadar Bazaar,Heritage,4.63,191944,0,Summer,4,15662,18.5,Medium,29.0,66,1,0,Low,690.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Market,4.15,284501,300,Monsoon,8,40262,31.1,High,18.4,50,0,1,Medium,1450.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Garden,4.77,91310,300,Monsoon,10,52333,11.4,High,13.4,62,0,0,Medium,1760.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Mehtab Bagh,Entertainment,4.14,150800,1500,Monsoon,8,31545,35.3,Medium,13.6,80,1,1,High,1940.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Akbar's Tomb,Religious,3.89,122408,1100,Monsoon,10,29632,24.5,Medium,15.5,89,1,0,High,1690.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Jama Masjid,Market,4.81,267508,0,Monsoon,10,16110,33.8,Medium,14.0,22,0,0,Low,610.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Itmad-ud-Daulah,Museum,3.85,254720,100,Summer,4,50223,11.7,High,24.2,51,1,0,Low,850.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Taj Mahal,Wildlife,4.78,32213,100,Summer,5,59450,16.6,High,33.4,57,1,1,Low,1090.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Entertainment,4.28,269159,100,Monsoon,7,5380,43.1,Low,24.7,77,1,0,Low,520.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Museum,Religious,4.18,5148,100,Winter,12,28745,5.7,Medium,25.2,47,1,1,Low,1130.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Agra Fort,Wildlife,4.35,14795,300,Summer,4,54204,39.2,High,34.7,44,0,0,Medium,1300.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mariam's Tomb,Garden,3.96,34381,50,Monsoon,9,27287,28.4,Medium,25.6,73,0,0,Low,500.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Religious,4.09,193210,1500,Monsoon,7,44503,14.0,High,33.5,66,1,0,High,2680.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Wildlife SOS,Market,4.83,60006,1500,Winter,1,53410,19.8,High,35.4,42,1,0,High,4930.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Ram Bagh,Market,4.66,104290,1500,Summer,6,2760,48.7,Low,24.0,43,0,0,High,1370.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Wildlife SOS,Wildlife,4.84,83097,100,Winter,1,12447,4.6,Low,34.5,29,0,0,Low,1050.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Wildlife,3.96,119614,1100,Winter,12,27017,37.9,Medium,41.0,83,1,0,High,2960.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Mehtab Bagh,Garden,4.11,280429,1100,Monsoon,8,59434,24.5,High,27.1,84,1,1,High,2450.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Taj Museum,Heritage,4.72,101213,100,Winter,1,10378,28.1,Low,11.6,40,0,0,Low,700.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Kalakriti Cultural Show,Religious,4.7,156756,1100,Summer,6,59911,37.5,High,12.5,66,1,0,High,2850.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Wildlife SOS,Wildlife,3.96,5559,50,Winter,2,39361,33.3,Medium,23.8,32,0,0,Low,760.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Heritage,3.86,102243,0,Summer,6,36600,25.7,Medium,27.4,68,0,1,Low,560.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Taj Mahal,Wildlife,4.86,190221,0,Summer,5,58768,25.1,High,15.1,22,0,0,Low,920.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.5,39743,0,Winter,2,16267,15.4,Medium,22.0,68,1,1,Low,1190.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mehtab Bagh,Garden,4.59,168377,300,Monsoon,3,19360,2.5,Medium,40.9,34,0,1,Medium,1740.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Kalakriti Cultural Show,Museum,3.87,69591,1100,Summer,4,15025,22.7,Medium,40.4,36,1,0,High,1760.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Sadar Bazaar,Entertainment,4.01,41382,100,Monsoon,3,12251,29.1,Low,16.9,72,0,1,Low,440.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Itmad-ud-Daulah,Garden,4.81,266878,0,Monsoon,7,9838,8.0,Low,26.3,73,1,0,Low,660.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mariam's Tomb,Heritage,4.09,268653,1100,Winter,11,47172,35.6,High,40.1,56,1,0,High,3170.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Fatehpur Sikri,Wildlife,3.99,287745,0,Summer,5,21116,36.1,Medium,32.6,82,1,1,Low,770.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Taj Mahal,Wildlife,4.23,144152,1100,Summer,4,15908,25.2,Medium,28.5,80,1,1,High,1990.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Kalakriti Cultural Show,Garden,4.5,43314,1100,Monsoon,10,11385,15.6,Low,18.4,86,1,1,High,1790.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Taj Museum,Religious,3.9,44477,1100,Monsoon,7,40737,42.2,High,28.6,50,0,1,High,1840.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Kalakriti Cultural Show,Heritage,4.51,172932,1100,Monsoon,7,30141,27.3,Medium,18.9,38,0,0,High,1620.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Wildlife SOS,Market,4.07,215481,0,Winter,11,12846,8.4,Low,25.0,88,0,1,Low,740.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Wildlife,4.87,245822,0,Monsoon,3,43616,5.4,High,23.9,64,1,0,Low,1280.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Itmad-ud-Daulah,Religious,4.56,276530,300,Summer,5,21522,9.9,Medium,12.7,29,1,1,Medium,1650.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Mariam's Tomb,Entertainment,4.23,19260,300,Summer,4,3074,28.2,Low,26.9,86,1,0,Medium,910.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Wildlife SOS,Museum,4.04,244423,600,Winter,2,20617,11.3,Medium,10.7,22,0,0,Medium,1480.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Fatehpur Sikri,Entertainment,4.11,277217,300,Monsoon,9,32960,7.6,Medium,30.6,41,1,0,Medium,1300.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Jama Masjid,Entertainment,4.08,274482,1500,Monsoon,9,14500,44.7,Low,24.7,57,1,0,High,1180.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Chini Ka Rauza,Entertainment,4.47,188744,300,Monsoon,7,13324,16.7,Low,41.9,41,1,0,Medium,940.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Chini Ka Rauza,Religious,4.21,296813,0,Winter,12,11611,32.9,Low,29.7,52,0,0,Low,620.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Market,4.44,250385,50,Monsoon,9,40440,43.7,High,24.3,71,1,0,Low,780.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Sadar Bazaar,Religious,4.59,122729,0,Monsoon,7,41159,48.1,High,29.2,79,0,1,Low,730.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Mariam's Tomb,Market,4.43,131865,600,Monsoon,7,19158,25.7,Medium,37.7,71,1,1,Medium,1200.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Itmad-ud-Daulah,Heritage,3.94,244073,50,Monsoon,9,59113,34.4,High,18.1,52,0,1,Low,750.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Mehtab Bagh,Entertainment,4.86,126937,1100,Monsoon,7,51950,15.0,High,17.7,22,1,0,High,2330.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Heritage,4.42,262777,1100,Monsoon,10,52044,31.0,High,28.7,43,0,0,High,2290.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Agra Fort,Museum,3.93,211271,600,Summer,5,39030,10.6,Medium,36.5,28,0,0,Medium,1100.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Taj Mahal,Garden,4.45,137828,1100,Monsoon,3,4576,39.2,Low,18.1,22,0,0,High,1240.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Agra Fort,Garden,4.53,52367,0,Monsoon,8,19118,13.5,Medium,31.6,46,0,1,Low,750.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Akbar's Tomb,Garden,3.83,156328,1500,Monsoon,8,43340,44.8,High,39.4,51,0,1,High,1960.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Sadar Bazaar,Market,4.2,278363,1100,Winter,2,35312,37.6,Medium,10.3,81,1,0,High,2980.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Sadar Bazaar,Entertainment,4.81,229691,0,Winter,11,49599,19.2,High,33.0,28,0,0,Low,1200.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Wildlife,4.22,160855,50,Monsoon,9,48716,26.6,High,12.4,25,0,0,Low,650.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Itmad-ud-Daulah,Religious,4.9,55613,600,Winter,2,35927,1.6,Medium,41.9,88,0,1,Medium,3010.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Luxury
+Fatehpur Sikri,Garden,4.44,60918,50,Winter,2,47948,33.8,High,16.0,57,0,0,Low,1400.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Religious,4.0,265440,1100,Summer,5,42597,13.0,High,24.3,35,1,0,High,2790.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Itmad-ud-Daulah,Religious,4.01,293516,300,Monsoon,9,41080,36.7,High,21.1,69,1,1,Medium,1330.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Chini Ka Rauza,Heritage,4.79,256942,100,Winter,2,15923,3.0,Medium,26.9,65,0,0,Low,1510.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Anguri Bagh,Religious,4.81,158329,600,Monsoon,7,39820,3.8,Medium,10.8,35,0,1,Medium,1570.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Jama Masjid,Entertainment,4.56,197214,1100,Summer,6,22067,24.7,Medium,31.9,69,0,0,High,1610.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Akbar's Tomb,Religious,4.63,78168,300,Monsoon,8,8403,6.4,Low,33.1,60,0,1,Medium,870.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Jama Masjid,Museum,4.73,273356,0,Monsoon,8,39405,18.5,Medium,18.9,85,1,1,Low,830.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Itmad-ud-Daulah,Museum,4.38,227071,300,Monsoon,8,51305,46.8,High,26.7,24,0,0,Medium,1290.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Jama Masjid,Religious,4.38,154666,1500,Monsoon,3,9399,37.2,Low,26.0,62,0,1,High,1140.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Akbar's Tomb,Heritage,4.61,184166,100,Monsoon,10,39122,30.1,Medium,40.0,60,0,0,Low,550.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Museum,Garden,4.09,46476,600,Summer,4,32285,32.6,Medium,21.4,87,0,1,Medium,1000.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Fatehpur Sikri,Museum,4.64,115290,1500,Summer,6,47278,5.5,High,20.5,79,1,1,High,3890.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Luxury
+Wildlife SOS,Museum,3.96,296909,50,Summer,5,24465,21.9,Medium,41.5,69,1,0,Low,570.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Market,3.95,247735,1500,Winter,2,53786,35.7,High,24.8,79,1,1,High,3470.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Luxury
+Mehtab Bagh,Religious,4.22,77577,1500,Monsoon,8,40644,45.8,High,16.7,47,1,1,High,2790.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Ram Bagh,Wildlife,3.95,56999,50,Summer,5,20344,22.8,Medium,11.5,80,1,1,Low,660.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Taj Mahal,Wildlife,4.29,206891,0,Monsoon,9,27854,21.8,Medium,17.9,80,1,1,Low,740.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Entertainment,4.78,134651,1500,Winter,2,9855,5.3,Low,22.5,79,0,0,High,2360.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Jama Masjid,Heritage,4.11,298362,0,Winter,2,28380,36.2,Medium,26.1,48,1,0,Low,890.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Museum,Entertainment,4.05,25169,100,Monsoon,10,23604,40.4,Medium,38.7,32,1,1,Low,610.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Akbar's Tomb,Wildlife,4.5,210863,1500,Monsoon,9,20093,20.6,Medium,37.3,32,0,0,High,1770.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Taj Mahal,Religious,4.09,221096,300,Monsoon,3,21689,33.0,Medium,33.3,47,1,1,Medium,1240.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Jama Masjid,Heritage,4.01,25478,600,Winter,12,30072,33.9,Medium,20.2,88,0,0,Medium,1570.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Sadar Bazaar,Wildlife,4.08,157418,50,Winter,2,30024,21.3,Medium,29.7,37,0,0,Low,850.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Museum,4.45,263492,100,Summer,5,15418,31.9,Medium,40.5,58,0,1,Low,750.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Akbar's Tomb,Entertainment,4.74,17834,100,Monsoon,3,39180,22.4,Medium,22.6,67,1,1,Low,710.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Museum,3.84,126844,1500,Summer,4,58494,23.3,High,29.4,81,1,0,High,2220.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Anguri Bagh,Market,4.43,239745,600,Monsoon,9,46706,7.5,High,31.8,70,1,1,Medium,2080.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Agra Fort,Museum,3.93,36017,0,Summer,4,28502,39.7,Medium,19.5,56,1,1,Low,620.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Entertainment,3.95,147954,1500,Monsoon,8,19273,15.2,Medium,10.5,75,1,0,High,1470.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Akbar's Tomb,Wildlife,4.01,19481,300,Winter,12,33358,15.6,Medium,29.2,83,0,0,Medium,1310.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Chini Ka Rauza,Religious,4.39,75765,600,Winter,1,20799,20.0,Medium,30.7,25,1,1,Medium,1700.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Kalakriti Cultural Show,Garden,4.36,204198,600,Winter,1,5573,36.9,Low,22.3,37,0,0,Medium,1060.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Anguri Bagh,Heritage,4.1,33834,300,Monsoon,9,23676,25.0,Medium,37.2,28,1,0,Medium,1050.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Itmad-ud-Daulah,Wildlife,4.43,144596,1500,Monsoon,3,10107,3.2,Low,19.9,44,0,0,High,1690.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Sadar Bazaar,Museum,4.54,89106,100,Winter,11,36318,3.4,Medium,10.1,48,1,0,Low,1760.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Taj Museum,Religious,3.92,158995,1500,Summer,4,3909,4.9,Low,40.1,55,0,0,High,1870.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Agra Fort,Religious,4.65,49512,300,Summer,5,40029,36.7,High,20.4,25,0,0,Medium,1390.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Fatehpur Sikri,Museum,4.78,105591,50,Summer,6,46725,45.2,High,15.2,75,1,0,Low,960.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Anguri Bagh,Wildlife,4.83,277028,50,Monsoon,10,4723,9.4,Low,12.5,57,0,1,Low,590.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mariam's Tomb,Garden,4.9,200242,50,Winter,12,10381,44.1,Low,20.1,58,1,1,Low,1020.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Taj Museum,Wildlife,3.83,24996,50,Summer,5,42146,44.9,High,41.4,72,1,0,Low,770.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Kalakriti Cultural Show,Garden,4.81,187088,600,Winter,11,2296,36.9,Low,32.7,88,0,0,Medium,1340.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Kalakriti Cultural Show,Religious,4.14,99527,50,Monsoon,8,53468,39.4,High,24.5,73,1,0,Low,780.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Mariam's Tomb,Heritage,4.8,274066,50,Summer,6,46721,6.7,High,18.7,70,1,0,Low,1250.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Chini Ka Rauza,Garden,4.61,131417,50,Summer,4,32346,5.7,Medium,39.5,42,1,1,Low,980.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mehtab Bagh,Entertainment,4.56,169762,50,Winter,2,31176,34.0,Medium,37.0,54,1,1,Low,1160.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Jama Masjid,Garden,4.48,121361,300,Summer,6,13284,11.1,Low,18.0,51,1,1,Medium,1370.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Museum,Heritage,4.62,289833,600,Summer,4,29475,12.2,Medium,26.8,89,0,1,Medium,1560.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Sadar Bazaar,Garden,4.07,118884,0,Monsoon,3,52110,42.7,High,34.9,29,0,1,Low,680.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Jama Masjid,Heritage,4.1,185249,1500,Winter,1,57803,37.5,High,35.8,54,0,1,High,3950.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Luxury
+Sadar Bazaar,Religious,3.94,61344,0,Summer,6,3055,45.7,Low,30.9,20,0,1,Low,470.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Wildlife,4.33,266910,300,Summer,5,35971,22.2,Medium,22.7,40,0,1,Medium,1290.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Chini Ka Rauza,Garden,4.06,119832,300,Winter,11,6857,12.8,Low,14.2,52,1,1,Medium,1760.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Taj Museum,Museum,4.11,140009,300,Monsoon,7,23326,27.1,Medium,39.8,76,0,0,Medium,870.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Taj Mahal,Wildlife,4.61,91984,300,Monsoon,9,30207,27.0,Medium,23.3,89,1,1,Medium,1080.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Market,4.21,209541,600,Summer,6,19669,7.6,Medium,20.2,22,1,1,Medium,1410.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Museum,Wildlife,4.07,234707,1100,Winter,1,9512,3.3,Low,35.6,29,0,0,High,2650.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Wildlife SOS,Wildlife,4.49,171415,1100,Winter,2,14714,1.9,Low,25.4,87,0,1,High,3300.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Jama Masjid,Heritage,4.71,214304,50,Winter,12,30054,31.8,Medium,13.8,87,0,0,Low,940.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Anguri Bagh,Entertainment,4.83,198596,300,Winter,11,54530,26.5,High,28.1,24,1,0,Medium,2300.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Mehtab Bagh,Market,4.14,19588,0,Summer,5,14380,27.4,Low,19.2,80,0,1,Low,550.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Market,4.58,255309,1500,Winter,1,57162,46.1,High,20.3,78,0,1,High,4550.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Taj Museum,Wildlife,4.79,37543,100,Monsoon,8,29315,25.5,Medium,37.8,89,0,1,Low,690.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Kalakriti Cultural Show,Entertainment,3.94,233208,0,Monsoon,3,56864,19.4,High,21.6,74,0,0,Low,600.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Anguri Bagh,Religious,4.48,173217,100,Winter,11,19206,33.3,Medium,39.1,20,1,0,Low,1030.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Fatehpur Sikri,Religious,3.86,51766,1500,Summer,5,30351,8.5,Medium,12.2,29,1,1,High,2020.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Taj Mahal,Museum,4.83,84993,300,Winter,1,49113,2.0,High,14.3,69,0,1,Medium,3910.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Luxury
+Anguri Bagh,Garden,4.19,196175,600,Winter,1,8044,34.8,Low,28.1,25,0,0,Medium,990.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Taj Mahal,Garden,4.21,54892,50,Summer,5,27965,22.3,Medium,40.3,53,0,1,Low,690.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Museum,4.82,230692,300,Monsoon,8,29659,19.6,Medium,26.2,31,0,1,Medium,1070.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Museum,Garden,3.98,255220,100,Summer,6,35038,18.1,Medium,27.6,78,0,0,Low,590.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Akbar's Tomb,Religious,3.8,192223,600,Summer,6,47638,40.1,High,28.9,51,0,0,Medium,1250.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Entertainment,3.85,284778,0,Summer,4,26561,34.2,Medium,10.8,32,1,1,Low,780.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mariam's Tomb,Entertainment,4.04,226668,100,Monsoon,3,58766,20.1,High,35.3,47,1,1,Low,790.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Agra Fort,Garden,4.07,96782,0,Summer,4,14807,39.9,Low,12.7,50,0,1,Low,420.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Sadar Bazaar,Museum,4.15,66606,300,Winter,12,54115,24.5,High,36.1,73,1,1,Medium,2170.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Kalakriti Cultural Show,Museum,4.77,257771,50,Monsoon,10,3746,2.6,Low,14.5,53,0,1,Low,810.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Chini Ka Rauza,Museum,4.16,120313,100,Monsoon,3,30810,7.3,Medium,38.9,61,0,1,Low,780.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mariam's Tomb,Entertainment,4.28,160223,600,Monsoon,10,2036,38.8,Low,36.9,59,1,1,Medium,910.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Agra Fort,Heritage,4.33,142405,1100,Monsoon,7,48638,7.1,High,28.8,41,1,0,High,2890.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Fatehpur Sikri,Museum,4.36,197081,50,Monsoon,3,49756,43.2,High,40.3,22,0,0,Low,770.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Kalakriti Cultural Show,Garden,3.87,220859,1500,Winter,12,21928,35.1,Medium,16.6,56,1,0,High,2440.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Fatehpur Sikri,Entertainment,4.79,234415,1500,Monsoon,8,12222,37.5,Low,29.8,33,0,0,High,1490.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Wildlife SOS,Garden,4.84,193874,0,Summer,4,16193,30.8,Medium,28.4,67,1,0,Low,790.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Museum,4.86,247718,1500,Monsoon,10,22101,2.6,Medium,25.0,72,1,1,High,3090.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Kalakriti Cultural Show,Wildlife,4.34,212627,1100,Monsoon,9,21346,14.8,Medium,27.0,89,0,0,High,1890.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Chini Ka Rauza,Heritage,3.81,138332,300,Summer,4,2347,22.9,Low,35.3,33,0,1,Medium,660.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Fatehpur Sikri,Heritage,4.56,193088,1500,Summer,4,24993,29.5,Medium,22.4,61,0,0,High,1690.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Ram Bagh,Religious,4.27,155033,600,Monsoon,7,35836,29.8,Medium,12.1,68,1,0,Medium,1140.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Sadar Bazaar,Market,4.57,153843,100,Winter,12,37053,30.7,Medium,12.9,38,0,1,Low,940.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Fatehpur Sikri,Heritage,4.44,113199,100,Winter,11,28844,43.1,Medium,40.6,72,1,1,Low,1240.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Jama Masjid,Entertainment,4.19,259451,1100,Monsoon,10,52566,21.8,High,12.1,57,0,0,High,1850.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Mehtab Bagh,Religious,4.19,153182,100,Winter,12,6923,47.8,Low,38.4,27,1,0,Low,750.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Religious,4.32,119427,50,Summer,5,26174,21.5,Medium,35.1,59,0,0,Low,590.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Entertainment,3.83,248722,600,Winter,1,12247,14.0,Low,25.9,47,1,0,Medium,1330.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Fatehpur Sikri,Wildlife,4.54,164950,1100,Winter,11,7914,11.1,Low,30.9,44,1,0,High,2980.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Sadar Bazaar,Market,4.42,131599,1100,Winter,1,10640,39.5,Low,31.6,68,0,0,High,1890.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Jama Masjid,Entertainment,4.8,237974,0,Monsoon,9,42761,19.7,High,40.6,27,0,0,Low,830.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Museum,Museum,4.1,238229,100,Monsoon,8,53444,13.4,High,24.0,46,0,1,Low,890.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Fatehpur Sikri,Market,4.04,166171,600,Monsoon,7,42639,43.8,High,32.6,41,0,1,Medium,1310.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Itmad-ud-Daulah,Museum,4.34,253827,0,Summer,6,18407,46.7,Medium,33.1,63,0,0,Low,710.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Ram Bagh,Entertainment,4.05,287187,300,Monsoon,9,4419,40.2,Low,38.8,46,0,1,Medium,770.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Agra Fort,Wildlife,4.41,244040,0,Monsoon,8,51410,21.8,High,19.9,73,1,1,Low,860.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Akbar's Tomb,Entertainment,4.61,194340,0,Winter,11,30020,18.6,Medium,41.0,70,1,0,Low,980.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Museum,3.85,27063,600,Monsoon,10,8200,24.7,Low,18.4,34,0,0,Medium,580.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Fatehpur Sikri,Wildlife,3.97,67085,1500,Monsoon,7,12265,24.9,Low,32.3,23,0,0,High,1130.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Itmad-ud-Daulah,Heritage,3.9,11050,0,Monsoon,7,23034,39.6,Medium,27.3,66,1,0,Low,500.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Anguri Bagh,Wildlife,4.32,277459,0,Summer,5,28519,41.0,Medium,14.1,26,1,1,Low,790.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Mehtab Bagh,Museum,4.23,8823,1500,Monsoon,7,5932,5.5,Low,30.7,40,0,1,High,1560.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Wildlife,4.45,258978,1500,Monsoon,10,51244,33.5,High,23.4,72,0,1,High,2230.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Mehtab Bagh,Religious,4.4,133259,600,Winter,11,29268,23.0,Medium,18.8,60,1,1,Medium,2150.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Mehtab Bagh,Museum,4.11,214137,600,Winter,2,28309,34.2,Medium,15.5,88,0,1,Medium,1420.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Garden,4.65,28880,300,Winter,2,2255,1.9,Low,35.7,74,0,1,Medium,1690.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Chini Ka Rauza,Heritage,4.39,284250,300,Summer,5,11474,37.1,Low,29.2,64,0,0,Medium,850.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Kalakriti Cultural Show,Religious,3.87,59645,0,Summer,5,14674,1.1,Low,25.9,45,0,1,Low,650.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Wildlife SOS,Wildlife,4.25,228098,0,Monsoon,9,6791,32.4,Low,38.1,66,0,0,Low,440.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Itmad-ud-Daulah,Heritage,3.92,95045,1100,Winter,2,7703,49.1,Low,34.3,48,0,1,High,1920.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Itmad-ud-Daulah,Entertainment,4.73,129786,50,Winter,1,4611,41.9,Low,35.6,79,1,0,Low,810.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Ram Bagh,Religious,4.54,254109,600,Summer,6,41328,27.6,High,41.3,54,0,1,Medium,1720.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Fatehpur Sikri,Religious,4.36,97554,1500,Monsoon,10,26665,41.5,Medium,23.6,23,0,0,High,1750.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Chini Ka Rauza,Heritage,4.14,109697,300,Winter,2,36964,10.7,Medium,23.2,63,1,1,Medium,2330.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Agra Fort,Heritage,4.39,195326,50,Summer,4,24159,47.7,Medium,25.5,25,0,0,Low,590.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Itmad-ud-Daulah,Wildlife,4.41,17809,100,Monsoon,3,40428,9.7,High,18.1,65,0,1,Low,990.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Wildlife SOS,Garden,4.4,67598,1500,Summer,4,14239,25.5,Low,29.0,47,0,0,High,1300.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Jama Masjid,Wildlife,3.99,71446,0,Winter,11,35717,34.6,Medium,23.3,41,1,0,Low,860.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Itmad-ud-Daulah,Museum,4.38,289329,0,Winter,2,54107,1.6,High,19.4,86,0,1,Low,2130.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Ram Bagh,Wildlife,4.43,194787,0,Winter,12,40665,31.7,High,35.1,56,0,0,Low,1100.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Mariam's Tomb,Market,4.6,270953,300,Winter,11,36875,36.1,Medium,36.7,38,1,0,Medium,2140.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Taj Mahal,Wildlife,4.77,223403,0,Winter,12,16167,37.9,Medium,17.0,49,1,1,Low,1270.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.53,53791,50,Monsoon,9,5259,21.8,Low,14.9,83,1,1,Low,510.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Chini Ka Rauza,Museum,4.29,228274,600,Winter,12,43684,15.1,High,15.1,65,1,0,Medium,2320.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Agra Fort,Entertainment,3.83,138624,300,Monsoon,3,47987,6.1,High,14.0,66,0,1,Medium,1550.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Sadar Bazaar,Entertainment,4.66,277667,100,Summer,6,15769,11.5,Medium,22.3,82,0,1,Low,940.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Jama Masjid,Museum,4.69,149542,0,Summer,5,55107,9.1,High,35.7,20,0,0,Low,1140.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Itmad-ud-Daulah,Market,3.99,273774,100,Monsoon,9,35333,2.8,Medium,27.1,25,0,1,Low,840.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Wildlife SOS,Entertainment,4.11,209222,50,Monsoon,9,3245,43.0,Low,19.9,48,0,0,Low,420.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Museum,3.93,23740,100,Summer,5,18569,44.9,Medium,11.8,71,1,1,Low,800.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Ram Bagh,Garden,4.36,253924,600,Summer,4,21154,25.1,Medium,20.8,69,1,1,Medium,1240.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Ram Bagh,Wildlife,4.04,295604,1500,Summer,6,23071,5.3,Medium,11.2,63,0,0,High,1950.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Sadar Bazaar,Wildlife,4.64,120871,100,Summer,5,52598,5.1,High,41.8,73,1,1,Low,1200.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Kalakriti Cultural Show,Entertainment,4.73,211132,100,Summer,6,45339,33.1,High,10.3,37,0,0,Low,1020.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Jama Masjid,Museum,4.68,54396,0,Summer,5,33912,29.1,Medium,37.3,44,1,1,Low,980.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Mehtab Bagh,Garden,4.83,238725,0,Summer,5,46063,3.2,High,39.4,32,0,0,Low,1110.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Wildlife,4.04,166298,1500,Monsoon,8,49021,31.5,High,26.2,45,1,1,High,2600.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Akbar's Tomb,Wildlife,4.56,135878,100,Winter,11,11243,32.8,Low,21.2,54,0,0,Low,830.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Museum,3.8,79442,100,Winter,2,45246,17.3,High,22.0,32,1,0,Low,1100.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Museum,Garden,3.84,152278,300,Monsoon,9,20361,1.4,Medium,11.9,34,1,1,Medium,1520.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Mehtab Bagh,Market,3.99,161215,300,Winter,2,49334,30.3,High,26.1,52,0,0,Medium,2080.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Jama Masjid,Wildlife,3.97,115205,100,Monsoon,9,18259,38.0,Medium,29.4,49,0,1,Low,490.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Sadar Bazaar,Heritage,4.89,129726,1100,Summer,6,31829,11.6,Medium,12.7,80,1,1,High,3170.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Luxury
+Taj Mahal,Entertainment,3.92,191968,1500,Monsoon,3,22282,31.1,Medium,36.5,57,0,0,High,1360.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Wildlife SOS,Museum,4.73,60786,300,Summer,6,42076,12.1,High,15.5,82,1,1,Medium,2500.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Agra Fort,Market,3.9,275855,0,Summer,4,37051,23.7,Medium,22.5,65,1,0,Low,740.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Ram Bagh,Entertainment,4.04,265228,1500,Monsoon,7,30172,13.0,Medium,28.5,81,0,0,High,1980.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Ram Bagh,Garden,4.65,227787,50,Monsoon,7,40057,28.5,High,16.9,34,0,0,Low,780.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Chini Ka Rauza,Religious,4.85,67040,600,Monsoon,10,4160,30.0,Low,33.6,57,1,0,Medium,1010.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Jama Masjid,Heritage,4.46,249533,1100,Summer,4,38700,22.1,Medium,27.7,26,1,1,High,2560.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Museum,Religious,4.51,219601,100,Monsoon,9,50926,1.6,High,32.3,70,1,1,Low,1290.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Agra Fort,Entertainment,4.3,10695,600,Winter,1,25382,31.6,Medium,13.1,72,0,0,Medium,1690.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Taj Mahal,Entertainment,4.83,21292,50,Summer,4,3614,13.3,Low,32.1,53,1,0,Low,610.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Taj Mahal,Heritage,3.98,296908,1500,Summer,4,40501,46.4,High,24.7,20,0,1,High,2410.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Kalakriti Cultural Show,Market,4.48,23781,1100,Winter,11,33126,34.5,Medium,35.4,87,1,0,High,2870.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Wildlife SOS,Religious,4.36,137773,1100,Monsoon,9,52438,7.1,High,11.3,71,1,1,High,2750.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Akbar's Tomb,Religious,3.82,274417,600,Monsoon,9,12033,6.3,Low,37.1,32,1,1,Medium,810.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Taj Mahal,Market,4.27,116889,50,Monsoon,8,51323,33.5,High,25.7,45,1,1,Low,970.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Wildlife SOS,Museum,3.84,292181,1500,Winter,11,29278,47.6,Medium,37.5,42,1,1,High,2810.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Jama Masjid,Religious,4.84,200543,1500,Monsoon,7,20907,37.1,Medium,15.7,89,1,1,High,2410.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Museum,Wildlife,3.94,7460,600,Winter,11,56698,26.3,High,21.8,53,1,1,Medium,2010.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Jama Masjid,Museum,4.02,67821,600,Winter,1,57665,37.6,High,24.1,24,0,0,Medium,1760.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Akbar's Tomb,Entertainment,4.05,211971,50,Winter,12,40164,24.9,High,32.5,79,0,0,Low,1140.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Jama Masjid,Market,4.65,52003,1500,Summer,4,16434,7.1,Medium,16.0,21,1,0,High,2820.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Taj Museum,Heritage,4.04,267390,50,Summer,6,7212,40.3,Low,17.6,84,0,1,Low,460.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Ram Bagh,Market,4.88,92687,1500,Winter,12,5691,13.3,Low,22.7,58,0,1,High,2980.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Taj Mahal,Market,4.26,41282,50,Winter,11,51911,47.0,High,18.0,87,0,1,Low,1460.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Jama Masjid,Market,4.08,269603,0,Summer,4,40041,24.3,High,35.4,46,1,1,Low,1010.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Sadar Bazaar,Garden,4.46,149535,1100,Monsoon,10,27474,21.6,Medium,26.3,21,1,0,High,1740.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Taj Mahal,Garden,4.5,161844,300,Winter,12,30490,33.1,Medium,16.7,68,1,0,Medium,1580.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Agra Fort,Heritage,4.5,25754,1100,Summer,6,9207,11.7,Low,25.9,61,0,0,High,1820.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Kalakriti Cultural Show,Heritage,4.09,269068,300,Summer,5,56333,4.7,High,18.8,22,0,1,Medium,1710.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Mariam's Tomb,Religious,3.81,11336,0,Monsoon,8,11630,9.2,Low,15.8,75,1,0,Low,560.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Anguri Bagh,Religious,4.14,224182,300,Summer,5,15027,28.2,Medium,37.0,25,0,1,Medium,1110.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Market,3.97,25448,50,Summer,4,53550,44.0,High,14.0,22,0,0,Low,850.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Anguri Bagh,Garden,4.56,161434,100,Monsoon,3,48539,12.8,High,27.8,52,0,1,Low,1090.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Fatehpur Sikri,Religious,4.16,17823,100,Winter,11,58146,13.1,High,35.3,63,1,1,Low,1980.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Fatehpur Sikri,Wildlife,4.12,172605,100,Winter,1,58234,20.7,High,38.5,31,0,0,Low,1100.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Chini Ka Rauza,Garden,3.93,78366,100,Monsoon,3,24441,40.1,Medium,14.9,39,0,1,Low,610.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Sadar Bazaar,Religious,4.26,169721,600,Summer,5,49445,35.2,High,32.5,40,1,1,Medium,1650.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Mariam's Tomb,Wildlife,4.02,167776,100,Summer,5,30391,20.7,Medium,32.9,48,0,1,Low,640.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Fatehpur Sikri,Garden,4.19,82338,0,Summer,4,30133,13.5,Medium,34.7,78,0,1,Low,820.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Mariam's Tomb,Heritage,4.13,169164,50,Monsoon,3,40413,11.8,High,31.7,26,0,1,Low,1000.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Market,4.69,269323,300,Summer,5,17919,27.5,Medium,10.8,89,1,0,Medium,1500.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Mehtab Bagh,Market,4.59,24465,0,Summer,5,6131,32.5,Low,29.5,75,1,0,Low,620.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Garden,4.43,140669,0,Winter,2,32788,43.9,Medium,35.6,67,1,1,Low,1170.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Mahal,Wildlife,4.34,171471,600,Winter,1,49805,7.8,High,18.1,31,1,0,Medium,2660.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Jama Masjid,Religious,4.09,40109,100,Summer,4,57808,19.0,High,27.8,72,0,1,Low,910.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Mariam's Tomb,Heritage,4.51,210338,300,Monsoon,8,24161,31.2,Medium,26.0,24,1,0,Medium,1040.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Kalakriti Cultural Show,Market,4.88,76942,50,Winter,1,15965,45.3,Medium,20.9,66,1,0,Low,1060.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Kalakriti Cultural Show,Religious,4.21,226404,300,Monsoon,9,5188,29.9,Low,32.2,62,1,1,Medium,830.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Museum,Religious,4.32,261687,100,Monsoon,9,15786,37.9,Medium,37.6,72,1,1,Low,670.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Fatehpur Sikri,Religious,4.05,295358,0,Monsoon,10,40745,4.8,High,35.2,79,0,1,Low,1000.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Budget
+Akbar's Tomb,Garden,4.01,219738,0,Winter,1,34596,10.5,Medium,19.1,69,0,1,Low,1020.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Anguri Bagh,Entertainment,4.44,107063,1500,Monsoon,10,6263,43.3,Low,12.6,27,0,1,High,1160.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Religious,4.25,31467,1500,Monsoon,3,2048,9.7,Low,41.6,58,0,0,High,1180.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Wildlife SOS,Museum,4.77,59607,100,Summer,4,23996,23.6,Medium,27.6,72,1,0,Low,910.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Museum,4.6,226432,1100,Monsoon,9,26474,27.4,Medium,14.1,42,1,0,High,1910.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Wildlife SOS,Religious,4.73,185926,0,Winter,11,43886,9.2,High,23.0,40,1,0,Low,1720.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Jama Masjid,Market,3.97,133019,0,Winter,12,58880,6.4,High,25.0,32,0,1,Low,1510.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Anguri Bagh,Market,4.37,167948,1500,Summer,6,16817,29.6,Medium,22.9,49,0,0,High,1650.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Sadar Bazaar,Religious,4.73,105153,300,Summer,5,36721,14.4,Medium,39.6,62,0,0,Medium,1530.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Kalakriti Cultural Show,Market,4.09,138461,600,Winter,1,50979,12.3,High,10.0,67,1,1,Medium,3070.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Akbar's Tomb,Garden,4.87,66742,300,Monsoon,7,34360,28.6,Medium,14.3,33,1,0,Medium,1060.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Market,4.28,67583,300,Summer,6,30924,13.6,Medium,22.2,40,0,0,Medium,1190.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Taj Mahal,Museum,4.55,133404,300,Winter,2,7056,22.9,Low,24.6,28,1,0,Medium,1560.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Mid-Range
+Taj Museum,Wildlife,4.36,154014,1100,Summer,5,48052,34.8,High,38.3,79,1,0,High,3040.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Luxury
+Itmad-ud-Daulah,Museum,3.89,206081,1500,Monsoon,3,25490,15.3,Medium,29.7,67,0,1,High,1560.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Jama Masjid,Museum,3.8,190639,300,Winter,1,37326,15.5,Medium,32.7,64,1,1,Medium,1770.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Kalakriti Cultural Show,Market,4.44,256749,50,Summer,5,53818,47.8,High,16.9,73,1,1,Low,960.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Sadar Bazaar,Heritage,4.85,13078,1500,Summer,5,25985,2.9,Medium,28.8,63,0,0,High,3240.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Luxury
+Taj Museum,Museum,4.57,230226,300,Winter,2,59865,32.5,High,18.8,81,1,1,Medium,2470.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Taj Museum,Wildlife,4.72,281469,600,Monsoon,7,3753,23.6,Low,38.5,47,1,0,Medium,1000.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Chini Ka Rauza,Heritage,3.89,278661,300,Winter,2,18876,12.1,Medium,17.2,52,0,0,Medium,1710.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Chini Ka Rauza,Market,3.84,75210,600,Monsoon,9,50082,11.3,High,19.3,63,1,1,Medium,1660.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
+Sadar Bazaar,Museum,3.96,152049,300,Summer,5,46839,5.8,High,32.5,37,1,1,Medium,1860.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Anguri Bagh,Garden,4.71,279025,600,Summer,5,34177,29.8,Medium,36.6,27,0,0,Medium,1050.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Sadar Bazaar,Entertainment,4.17,11553,50,Winter,11,3379,25.3,Low,36.4,20,0,0,Low,600.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Agra Fort,Heritage,4.22,22769,50,Winter,12,19326,37.4,Medium,11.6,77,1,0,Low,950.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Akbar's Tomb,Religious,3.82,276889,50,Monsoon,9,17861,4.4,Medium,26.3,87,1,1,Low,800.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Entertainment,4.29,225421,50,Monsoon,10,31520,35.7,Medium,14.9,49,1,0,Low,700.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Anguri Bagh,Garden,4.01,163795,0,Monsoon,8,41107,38.9,High,15.5,53,0,0,Low,650.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Chini Ka Rauza,Entertainment,3.82,298427,50,Winter,2,8822,37.1,Low,32.4,47,0,0,Low,530.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Kalakriti Cultural Show,Heritage,4.75,144325,1100,Winter,2,52969,36.4,High,16.1,40,1,0,High,4920.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Luxury
+Fatehpur Sikri,Heritage,4.23,85781,1100,Summer,5,27936,3.3,Medium,22.3,38,1,0,High,3150.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Luxury
+Agra Fort,Museum,4.53,211422,50,Winter,2,15890,40.2,Medium,39.4,61,0,1,Low,1200.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Religious,4.01,35921,50,Monsoon,8,25211,25.9,Medium,15.2,54,0,0,Low,600.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Jama Masjid,Entertainment,4.39,295144,300,Summer,5,55741,24.5,High,32.4,43,1,0,Medium,1430.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Wildlife SOS,Entertainment,4.81,264589,600,Winter,12,48152,13.5,High,18.4,61,0,1,Medium,2800.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Kalakriti Cultural Show,Heritage,4.23,169434,600,Winter,12,51658,8.8,High,22.7,21,0,1,Medium,2740.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Anguri Bagh,Religious,4.32,106982,1500,Monsoon,7,18720,4.7,Medium,39.3,32,0,1,High,2620.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Wildlife SOS,Garden,3.81,47903,0,Monsoon,3,43506,22.5,High,22.6,69,1,0,Low,660.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Wildlife SOS,Religious,4.05,23226,100,Monsoon,3,53968,40.6,High,35.0,71,1,0,Low,860.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Kalakriti Cultural Show,Entertainment,4.86,72593,600,Summer,6,20413,10.2,Medium,37.5,77,0,1,Medium,1400.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Itmad-ud-Daulah,Market,4.61,123115,0,Summer,5,2394,39.9,Low,14.2,69,1,0,Low,530.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Ram Bagh,Market,4.86,55151,0,Summer,5,36329,10.1,Medium,14.0,31,0,0,Low,840.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Mariam's Tomb,Wildlife,4.62,104919,1500,Summer,5,22138,1.9,Medium,20.0,57,1,1,High,3490.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Sadar Bazaar,Museum,4.72,173767,1100,Monsoon,9,6429,16.0,Low,11.2,56,1,1,High,1690.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Agra Fort,Religious,4.65,178925,300,Monsoon,10,38818,12.9,Medium,41.7,35,0,0,Medium,1040.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Itmad-ud-Daulah,Heritage,3.96,129555,1500,Winter,11,58872,36.9,High,21.4,27,0,1,High,3830.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Luxury
+Akbar's Tomb,Entertainment,4.09,138703,50,Summer,4,21056,17.6,Medium,15.6,38,0,0,Low,550.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Agra Fort,Market,3.84,195330,300,Monsoon,7,44192,45.4,High,11.3,39,0,0,Medium,960.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Sadar Bazaar,Garden,4.52,76028,100,Summer,4,9111,25.6,Low,10.6,28,1,0,Low,630.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Agra Fort,Entertainment,4.37,130093,300,Monsoon,9,6096,46.8,Low,20.5,55,0,1,Medium,890.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Chini Ka Rauza,Market,3.94,135509,0,Monsoon,8,34963,22.0,Medium,19.8,26,1,0,Low,650.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Mehtab Bagh,Garden,4.09,27007,1100,Winter,11,19105,13.3,Medium,34.9,56,0,0,High,3190.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Sadar Bazaar,Heritage,4.35,130801,300,Monsoon,3,44062,32.2,High,34.0,35,0,0,Medium,1280.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Museum,Wildlife,4.32,14387,0,Monsoon,3,13279,18.9,Low,10.4,47,0,0,Low,430.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Wildlife SOS,Market,3.86,18580,0,Summer,5,59743,13.0,High,33.4,51,1,0,Low,860.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mariam's Tomb,Garden,4.71,270790,300,Summer,4,53515,20.9,High,37.1,74,0,0,Medium,1440.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Agra Fort,Wildlife,4.79,271891,1500,Monsoon,7,2045,43.3,Low,25.4,33,1,1,High,1610.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Mariam's Tomb,Entertainment,3.97,157420,0,Monsoon,7,37744,28.4,Medium,31.3,56,1,0,Low,550.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Ram Bagh,Museum,4.65,133824,100,Monsoon,8,31605,11.3,Medium,29.2,44,1,1,Low,960.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Kalakriti Cultural Show,Heritage,4.41,111960,50,Monsoon,8,9269,18.9,Low,40.0,59,0,1,Low,470.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Taj Museum,Garden,4.0,61879,1500,Summer,4,2303,36.1,Low,12.7,37,0,1,High,1190.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Agra Fort,Wildlife,4.43,129697,300,Monsoon,10,52536,3.0,High,10.7,66,1,0,Medium,1860.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Sadar Bazaar,Entertainment,4.81,5997,100,Monsoon,10,45769,45.6,High,30.2,81,1,1,Low,1090.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Ram Bagh,Museum,3.94,253505,50,Winter,1,29157,47.4,Medium,21.7,34,1,1,Low,930.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Taj Museum,Entertainment,4.47,221249,100,Winter,1,34994,29.4,Medium,30.7,20,0,1,Low,1160.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Mariam's Tomb,Wildlife,4.42,55022,50,Winter,12,40038,47.7,High,22.4,49,0,0,Low,1230.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Jama Masjid,Entertainment,4.02,119463,300,Winter,1,31006,21.9,Medium,14.3,53,1,1,Medium,1800.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Mid-Range
+Agra Fort,Heritage,4.38,159473,300,Monsoon,10,43335,18.1,High,33.7,80,0,0,Medium,1270.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Chini Ka Rauza,Wildlife,4.45,52024,100,Monsoon,3,58965,43.0,High,10.0,47,1,0,Low,950.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Taj Museum,Garden,4.0,100149,600,Monsoon,7,4673,4.3,Low,41.2,21,0,0,Medium,880.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Chini Ka Rauza,Entertainment,4.0,25641,600,Monsoon,7,37797,47.6,Medium,30.3,87,1,1,Medium,1160.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Jama Masjid,Wildlife,4.8,173082,1100,Summer,6,20095,11.8,Medium,25.3,66,1,1,High,3000.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Luxury
+Anguri Bagh,Museum,4.44,181169,1500,Monsoon,9,55276,45.4,High,36.7,33,1,0,High,2270.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Mid-Range
+Agra Fort,Heritage,4.08,214190,1500,Summer,5,2863,17.3,Low,15.6,33,0,0,High,1400.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Fatehpur Sikri,Museum,4.83,45491,300,Monsoon,9,48639,38.4,High,32.5,65,0,1,Medium,1630.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Kalakriti Cultural Show,Museum,4.26,128447,1100,Winter,11,2244,5.9,Low,18.3,45,0,1,High,2630.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Jama Masjid,Wildlife,3.81,212358,0,Monsoon,8,10076,44.7,Low,30.9,41,1,0,Low,470.0,"Agra Fort, Sadar Bazaar, Kinari Bazaar, Anguri Bagh",Budget
+Taj Museum,Heritage,4.77,283496,50,Winter,11,47650,44.8,High,19.3,49,0,1,Low,1620.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Mid-Range
+Akbar's Tomb,Entertainment,3.95,190922,1100,Winter,1,59689,31.5,High,25.0,65,1,0,High,3810.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Fatehpur Sikri,Museum,4.51,186880,600,Winter,12,8611,35.3,Low,24.9,39,1,1,Medium,1680.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Garden,4.38,291608,600,Summer,6,44840,36.7,High,13.9,69,1,0,Medium,1680.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Mid-Range
+Mariam's Tomb,Entertainment,4.77,163273,100,Summer,6,51966,41.1,High,41.7,73,1,1,Low,1200.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Mehtab Bagh,Market,4.1,91755,50,Monsoon,3,2794,29.3,Low,18.3,21,1,1,Low,520.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Chini Ka Rauza,Wildlife,4.35,33365,1100,Monsoon,8,13213,31.3,Low,12.0,81,0,1,High,1420.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Ram Bagh,Museum,4.18,274594,1100,Summer,4,16515,19.8,Medium,28.9,36,0,0,High,1550.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Mehtab Bagh,Heritage,4.87,20457,600,Winter,2,22886,17.6,Medium,32.5,71,0,0,Medium,1940.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Fatehpur Sikri,Religious,3.98,276952,600,Winter,2,54882,15.0,High,10.8,85,0,0,Medium,2050.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Agra Fort,Market,3.9,47407,300,Winter,11,15338,49.5,Medium,31.9,75,0,0,Medium,1200.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Mariam's Tomb,Entertainment,4.72,261055,1100,Monsoon,8,41963,22.3,High,16.4,75,0,0,High,2480.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Mid-Range
+Mehtab Bagh,Heritage,4.34,193499,1100,Summer,4,41351,4.2,High,19.8,73,1,0,High,3350.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Itmad-ud-Daulah,Wildlife,4.66,32313,100,Summer,4,44103,43.0,High,22.5,37,0,0,Low,840.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Itmad-ud-Daulah,Market,4.34,275804,300,Summer,4,41823,22.3,High,14.2,71,0,0,Medium,1470.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Agra Fort,Wildlife,4.23,15110,0,Monsoon,3,23555,20.8,Medium,24.3,27,1,0,Low,570.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Agra Fort,Religious,4.36,27222,100,Monsoon,9,36318,38.4,Medium,23.7,57,1,1,Low,790.0,"Taj Mahal, Anguri Bagh, Jama Masjid, Kinari Bazaar",Budget
+Fatehpur Sikri,Museum,4.23,279805,1500,Monsoon,10,57235,8.2,High,13.1,83,0,0,High,2620.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Chini Ka Rauza,Entertainment,3.82,5064,300,Winter,2,6849,44.5,Low,17.3,62,1,0,Medium,1180.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Entertainment,4.02,278010,50,Winter,11,54658,30.3,High,16.8,70,1,1,Low,1210.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Itmad-ud-Daulah,Wildlife,4.6,142039,1500,Monsoon,9,23742,2.4,Medium,30.1,42,0,1,High,2460.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Mid-Range
+Mariam's Tomb,Museum,4.78,218053,1500,Winter,2,19564,31.5,Medium,20.1,52,0,1,High,3300.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Luxury
+Mariam's Tomb,Museum,4.6,287615,600,Monsoon,10,28284,43.5,Medium,30.2,21,0,0,Medium,1140.0,"Akbar Tomb, Sadar Bazaar, Fatehpur Sikri, Wildlife SOS",Budget
+Kalakriti Cultural Show,Garden,4.09,80955,600,Winter,1,18676,29.9,Medium,30.7,25,1,0,Medium,1750.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Sadar Bazaar,Religious,4.26,160418,1500,Winter,2,10619,14.4,Low,26.2,55,0,1,High,2330.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Chini Ka Rauza,Museum,3.98,151444,0,Monsoon,9,19279,46.6,Medium,20.3,43,0,1,Low,590.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Wildlife SOS,Garden,4.53,212606,1100,Winter,12,36069,10.0,Medium,16.8,32,0,1,High,3600.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Luxury
+Taj Mahal,Entertainment,4.82,257051,100,Winter,1,38075,24.1,Medium,22.7,31,1,1,Low,1420.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Religious,4.66,173377,600,Monsoon,10,23352,46.2,Medium,25.4,68,1,0,Medium,1020.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Taj Mahal,Market,4.44,245310,0,Winter,12,12265,41.6,Low,13.5,88,1,0,Low,880.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Market,3.87,81421,100,Summer,6,32028,29.3,Medium,21.3,72,0,0,Low,570.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Mehtab Bagh,Heritage,3.97,47597,1500,Winter,12,20702,45.7,Medium,36.3,86,1,1,High,3470.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Luxury
+Wildlife SOS,Garden,4.8,243078,600,Monsoon,9,14121,21.5,Low,19.5,67,0,0,Medium,740.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Ram Bagh,Religious,4.33,67708,1500,Monsoon,8,24560,10.3,Medium,27.7,68,1,1,High,2470.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Mid-Range
+Taj Mahal,Market,4.87,242145,50,Monsoon,10,10384,12.4,Low,25.7,40,1,1,Low,800.0,"Agra Fort, Mehtab Bagh, Taj Museum, Itmad-ud-Daulah",Budget
+Sadar Bazaar,Garden,4.17,144374,300,Monsoon,8,26430,45.9,Medium,41.9,49,1,1,Medium,1010.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Budget
+Wildlife SOS,Market,3.96,239659,0,Monsoon,9,31281,43.8,Medium,17.3,33,0,1,Low,640.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Mehtab Bagh,Heritage,4.11,75605,0,Monsoon,7,18891,16.6,Medium,29.9,45,1,1,Low,710.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Budget
+Akbar's Tomb,Wildlife,4.77,254975,100,Monsoon,7,30390,39.1,Medium,22.3,57,1,0,Low,620.0,"Wildlife SOS, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Budget
+Sadar Bazaar,Market,4.46,155619,1500,Summer,4,41520,28.2,High,15.9,22,0,0,High,2250.0,"Agra Fort, Jama Masjid, Kinari Bazaar, Taj Mahal",Mid-Range
+Fatehpur Sikri,Market,4.36,227873,100,Winter,2,22875,3.4,Medium,37.4,29,1,1,Low,1770.0,"Buland Darwaza, Jodha Bai Palace, Panch Mahal, Birbal Bhavan",Mid-Range
+Chini Ka Rauza,Religious,3.82,89335,1100,Summer,5,29476,48.8,Medium,37.8,24,0,0,High,1370.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Budget
+Itmad-ud-Daulah,Garden,4.4,257915,50,Summer,5,21017,17.3,Medium,22.8,43,1,1,Low,830.0,"Chini Ka Rauza, Ram Bagh, Mariam Tomb, Mehtab Bagh",Budget
+Ram Bagh,Heritage,4.11,173439,100,Summer,6,14218,32.6,Low,22.7,42,1,1,Low,540.0,"Chini Ka Rauza, Itmad-ud-Daulah, Mehtab Bagh, Taj Museum",Budget
+Kalakriti Cultural Show,Garden,3.97,74806,1500,Monsoon,8,5603,47.6,Low,12.3,87,1,1,High,1440.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Budget
+Mehtab Bagh,Entertainment,4.22,206750,1500,Winter,2,27507,28.4,Medium,16.0,57,0,1,High,2430.0,"Taj Mahal, Ram Bagh, Chini Ka Rauza, Itmad-ud-Daulah",Mid-Range
+Wildlife SOS,Market,4.66,183908,300,Summer,5,32394,42.1,Medium,13.3,24,1,1,Medium,1590.0,"Akbar Tomb, Fatehpur Sikri, Mariam Tomb, Sadar Bazaar",Mid-Range
+Kalakriti Cultural Show,Entertainment,4.54,235561,1100,Monsoon,9,5447,15.1,Low,26.0,62,1,0,High,1650.0,"Agra Fort, Taj Mahal, Sadar Bazaar, Jama Masjid",Mid-Range
+Taj Museum,Garden,4.49,88205,50,Summer,6,42247,14.1,High,32.9,46,0,1,Low,1250.0,"Taj Mahal, Agra Fort, Mehtab Bagh, Anguri Bagh",Budget
+Anguri Bagh,Heritage,3.8,17210,600,Monsoon,9,42358,45.2,High,36.1,73,0,1,Medium,1270.0,"Agra Fort, Jama Masjid, Taj Mahal, Diwan-i-Khas",Budget
+Chini Ka Rauza,Entertainment,4.27,153388,1100,Monsoon,9,9240,1.8,Low,26.6,22,0,1,High,1630.0,"Itmad-ud-Daulah, Ram Bagh, Mehtab Bagh, Taj Mahal",Mid-Range
